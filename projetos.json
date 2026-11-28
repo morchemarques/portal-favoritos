@@ -38,6 +38,15 @@
       "destaque": false,
       "botao": "Abrir projeto",
       "imagem": "calendario-horta-icon.png"
+    },
+    {
+      "nome": "Nossas Novidades",
+      "descricao": "Receitas, histórias, nossos projetos e um fórum com temas variados. Tudo com conteúdo autoral.",
+      "link": "https://morchemarques.github.io/nossas-novidades/",
+      "acesso": "livre",
+      "destaque": false,
+      "botao": "Acessar Página",
+      "iconeAuto": true
     }
   ]
 }
