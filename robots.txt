@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://morchemarques.github.io/portal-favoritos/sitemap.xml

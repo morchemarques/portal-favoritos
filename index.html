@@ -5,6 +5,20 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#5c4033">
 <meta name="description" content="Portal pessoal com busca, favoritos e vitrine de projetos.">
+<!-- seo-2026-12-15 -->
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://morchemarques.github.io/portal-favoritos/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Portal Favoritos">
+<meta property="og:title" content="Portal Favoritos — Busca, favoritos e projetos">
+<meta property="og:description" content="Portal pessoal com busca, favoritos e vitrine de projetos.">
+<meta property="og:url" content="https://morchemarques.github.io/portal-favoritos/">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Portal Favoritos">
+<meta name="twitter:description" content="Portal pessoal com busca, favoritos e vitrine de projetos.">
+<!-- google-site-verification: cole aqui o codigo do Search Console -->
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Portal Favoritos","url":"https://morchemarques.github.io/portal-favoritos/","inLanguage":"pt-BR","description":"Portal pessoal com busca, favoritos e vitrine de projetos."}</script>
 <title>Portal Favoritos</title>
 <link rel="icon" type="image/svg+xml" href="icon.svg">
 <link rel="apple-touch-icon" href="icon-192.png">
@@ -288,6 +302,37 @@ hr{width:100%;border:0;border-top:1px solid var(--line);margin:4px 0}
  .top-tools{flex-direction:column;gap:6px}
 }
 @media (max-width:360px){.top h1{white-space:normal}.nn-gato{width:72px}.nn-gato svg{width:72px;height:64px}}
+
+/* ===== Cabeçalho refeito (2026-12-15): casinha + texto, botões sem sobrepor ===== */
+.top{display:block;padding:16px 18px}
+.top-row{display:flex;flex-wrap:wrap;align-items:flex-start;gap:10px 12px;width:100%}
+.brand{display:flex;align-items:center;gap:14px;flex:1 1 300px;min-width:0;max-width:100%}
+.hero-intro-texto{flex:1 1 auto;min-width:0}
+.kicker{margin:0 0 5px;color:#f7c873;font-size:12.5px;font-weight:800;letter-spacing:.6px;text-transform:uppercase;line-height:1.45;overflow-wrap:break-word}
+.brand-text{padding-top:0;min-width:0}
+.top h1{margin:0;font-size:clamp(26px,5vw,38px);line-height:1.08;white-space:normal;overflow-wrap:break-word}
+.top .sub{display:block;margin:6px 0 0;font-size:14px;line-height:1.4;color:rgba(255,255,255,.86)}
+.top-tools{display:flex;flex-direction:row;align-items:center;gap:8px;flex:none;margin-left:auto;padding-top:2px}
+.actions-wrap{width:100%}
+@media (max-width:640px){
+ .top{padding:14px}
+ .top-row{flex-direction:column;flex-wrap:nowrap;gap:8px}
+ .brand{flex:none;width:100%;gap:12px;align-items:center}
+ .nn-gato{width:84px;flex:none}
+ .nn-gato svg{width:84px;height:75px}
+ .nn-gato-balao{max-width:84px}
+ .kicker{font-size:11px;letter-spacing:.4px}
+ .top h1{font-size:27px}
+ .top .sub{font-size:13.5px}
+ .top-tools{margin-left:0;align-self:flex-end;padding-top:0}
+ .top .icon-btn{width:40px;height:40px}
+}
+@media (max-width:360px){
+ .nn-gato{width:72px}
+ .nn-gato svg{width:72px;height:64px}
+ .nn-gato-balao{max-width:72px}
+ .top h1{font-size:24px}
+}
 </style>
 </head>
 <body>
@@ -390,7 +435,8 @@ hr{width:100%;border:0;border-top:1px solid var(--line);margin:4px 0}
           <div class="hero-intro-texto">
             <p class="kicker">Receitas · Histórias · Programas · Vendas</p>
 <div class="brand-text"><h1 id="siteTitle">Portal Favoritos</h1><p class="sub">Busca, favoritos e projetos em um só lugar</p></div>
-</div>
+          </div>
+        </div>
 <div class="top-tools"><button class="icon-btn" id="toggleMenu" type="button" aria-label="Mostrar ou esconder opções" aria-expanded="false" aria-controls="topActions" title="Opções"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><button class="icon-btn" id="topInstall" type="button" aria-label="Instalar aplicativo" title="Instalar aplicativo" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg></button><button class="icon-btn" id="openSettings" type="button" aria-label="Configurações"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1Z"/></svg></button></div>
 </div>
 <div class="actions-wrap" id="topActions"><div class="actions-inner"><div class="actions">
