@@ -266,6 +266,28 @@ hr{width:100%;border:0;border-top:1px solid var(--line);margin:4px 0}
 @media (hover:hover){.card:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(31,41,55,.14)}}
 @media (prefers-reduced-motion:reduce){.card{transition:none}.card:hover{transform:none}}
 
+
+/* ===== Cabeçalho largura toda (2026-12-15) ===== */
+.top{padding:16px 18px}
+.top-row{width:100%;align-items:flex-start;gap:10px}
+.brand{flex:1 1 auto;min-width:0;align-items:center;gap:14px}
+.hero-intro-texto{flex:1 1 auto;min-width:0}
+.kicker{margin:0 0 4px;color:#f7c873;font-size:12.5px;font-weight:800;letter-spacing:.6px;text-transform:uppercase;line-height:1.4}
+.brand-text{padding-top:0}
+.top h1{font-size:clamp(26px,5vw,38px);line-height:1.05;white-space:nowrap}
+.top .sub{display:block;margin-top:5px;font-size:14px;color:rgba(255,255,255,.85)}
+.top-tools{flex:none;align-self:flex-start;padding-top:4px}
+.actions{width:100%}
+@media (max-width:520px){
+ .top{padding:14px}
+ .brand{gap:10px}
+ .nn-gato{width:82px}.nn-gato svg{width:82px;height:73px}.nn-gato-balao{max-width:82px}
+ .kicker{font-size:10.5px;letter-spacing:.3px}
+ .top h1{font-size:clamp(21px,6.2vw,26px)}
+ .top .sub{font-size:12.5px}
+ .top-tools{flex-direction:column;gap:6px}
+}
+@media (max-width:360px){.top h1{white-space:normal}.nn-gato{width:72px}.nn-gato svg{width:72px;height:64px}}
 </style>
 </head>
 <body>
