@@ -348,9 +348,66 @@ hr{width:100%;border:0;border-top:1px solid var(--line);margin:4px 0}
 @media (max-width:640px){
  .top-tools{top:8px;right:8px}
 }
+
+/* ===== Portal Favoritos 2026-12-25 ===== */
+.skip-link{position:absolute;left:12px;top:-60px;z-index:100;background:#fff;color:#3b2a21;padding:12px 16px;border-radius:12px;font-weight:800}
+.skip-link:focus{top:12px}
+
+.quick-nav{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.quick-nav a{display:grid;place-items:center;min-height:48px;padding:8px 4px;border-radius:14px;background:rgba(255,255,255,.82);border:1px solid var(--line);color:var(--brand);font-size:13px;font-weight:800;text-align:center;text-decoration:none;box-shadow:0 4px 14px rgba(31,41,55,.08)}
+.quick-nav a:focus-visible,.btn:focus-visible,.pill:focus-visible,.favTab:focus-visible,.favSize button:focus-visible{outline:3px solid #d98e2b;outline-offset:2px}
+.card-actions{display:grid;grid-template-columns:1fr auto;gap:8px}
+.card-actions .share-card{min-width:52px;padding:0 14px}
+.servicos-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:16px}
+.servico{padding:14px;border:1px solid var(--line);border-radius:16px;background:#fffaf5}
+.servico strong{display:block;color:var(--brand);margin-bottom:6px}
+.servico p{margin:0;color:var(--muted);font-size:13.5px;line-height:1.45}
+.pedido-form{display:grid;gap:12px}
+.pedido-form .cols{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.pedido-form textarea{min-height:96px;resize:vertical}
+.pedido-form input,.pedido-form select,.pedido-form textarea{width:100%;min-height:48px;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:#fff;color:var(--text);font:inherit}
+.bottom-nav{display:none}
+@media (max-width:640px){
+ body{padding-bottom:76px}
+ .wrap{padding:12px 12px 28px;gap:14px}
+ .panel{padding:16px;border-radius:18px}
+ .top{padding:16px}
+ .brand{gap:10px}
+ .nn-gato{width:72px}.nn-gato svg{width:72px;height:64px}.nn-gato-balao{max-width:72px}
+ .kicker{font-size:11px;padding-right:42px}
+ .top h1{font-size:26px}
+ .top .sub{font-size:13px}
+ .actions .pill{min-height:48px;flex:1 1 42%;justify-content:center}
+ .search{grid-template-columns:1fr auto;grid-template-areas:"q b" "e e";gap:8px;padding:12px}
+ .search input{grid-area:q;min-height:52px;font-size:16px}
+ .search .btn{grid-area:b;min-height:52px;padding:0 16px}
+ .search select{grid-area:e;max-width:none;min-height:44px}
+ .fav-panel{border-width:1px;box-shadow:0 8px 24px rgba(217,142,43,.22)}
+ .fav-panel .section-head{align-items:flex-start;flex-wrap:wrap}
+ .fav-panel .section-head .row{width:100%}
+ .fav-panel .section-head .row .btn{flex:1;min-height:44px}
+ .favTab{min-height:44px}
+ .favSize{flex-wrap:wrap}
+ .favSize button{min-height:44px;padding:0 12px}
+ .cards{grid-template-columns:1fr;gap:12px}
+ .card{padding:14px;gap:10px}
+ .card-head .ico{width:48px;height:48px}
+ .card .btn{min-height:50px}
+ .servicos-grid{grid-template-columns:1fr}
+ .pedido-form .cols{grid-template-columns:1fr}
+ .quick-nav{display:none}
+ .bottom-nav{position:fixed;left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom));z-index:50;display:grid;grid-template-columns:repeat(4,1fr);gap:4px;padding:6px;border:1px solid rgba(92,64,51,.18);border-radius:18px;background:rgba(255,255,255,.94);box-shadow:0 12px 34px rgba(31,41,55,.24);backdrop-filter:blur(12px)}
+ .bottom-nav a{display:grid;place-items:center;min-height:48px;border-radius:13px;color:var(--brand);font-size:12px;font-weight:800;text-decoration:none;text-align:center}
+ .bottom-nav a:active{background:var(--brand-soft)}
+ dialog{width:calc(100vw - 24px);max-height:calc(100dvh - 24px)}
+}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+html{scroll-behavior:smooth}
+section[id],form[id]{scroll-margin-top:14px}
 </style>
 </head>
 <body>
+<a class="skip-link" href="#favSection">Ir para os favoritos</a>
 <div class="wrap">
 <header class="panel top">
 <div class="top-row">
@@ -448,7 +505,7 @@ hr{width:100%;border:0;border-top:1px solid var(--line);margin:4px 0}
             <span class="nn-gato-balao" id="nn-gato-balao" aria-live="polite"></span>
           </button>
           <div class="hero-intro-texto">
-            <p class="kicker">Receitas · Histórias · Programas · Vendas</p>
+            <p class="kicker">Sua página inicial, simples e rápida</p>
 <div class="brand-text"><h1 id="siteTitle">Portal Favoritos</h1><p class="sub">Busca, favoritos e projetos em um só lugar</p></div>
           </div>
         </div>
@@ -463,6 +520,9 @@ hr{width:100%;border:0;border-top:1px solid var(--line);margin:4px 0}
 <a class="pill" href="mailto:morchemarques@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>E-mail</a>
 </div></div></div>
 </header>
+<nav class="quick-nav" aria-label="Acesso rápido">
+<a href="#searchForm">Buscar</a><a href="#favSection">★ Favoritos</a><a href="#showcase">Projetos</a><a href="#pedido">Pedir serviço</a>
+</nav>
 
 <section class="panel featured" id="featured" hidden>
 <div class="section-head"><h2>Acesso principal</h2></div>
@@ -481,7 +541,7 @@ hr{width:100%;border:0;border-top:1px solid var(--line);margin:4px 0}
 <div class="row"><button class="btn light small" id="openSync" type="button">Sincronizar</button><button class="btn light small" id="toggleEdit" type="button">Editar</button></div>
 </div>
 <div class="favTabs" id="favTabs" role="tablist"></div>
-<div class="favSize" id="favSize" role="group" aria-label="Tamanho dos favoritos"><span>Tamanho</span><button type="button" data-tam="p">Pequeno</button><button type="button" data-tam="m">Médio</button><button type="button" data-tam="g">Grande</button></div>
+<div class="favSize" id="favSize" role="group" aria-label="Tamanho dos favoritos"><span>Tamanho</span><button type="button" data-tam="p">Pequeno</button><button type="button" data-tam="m">Médio</button><button type="button" data-tam="g">Grande</button><button type="button" id="backupFavBtn" title="Baixar uma cópia dos favoritos">Exportar backup</button></div>
 <div class="grid" id="favGrid"></div>
 <p class="empty" id="favEmpty" hidden>Nenhum favorito nesta guia. Toque em Adicionar para criar o primeiro.</p>
 </section>
@@ -490,6 +550,36 @@ hr{width:100%;border:0;border-top:1px solid var(--line);margin:4px 0}
 <div class="section-head"><h2>Nossos Projetos</h2></div>
 <div class="cards" id="cards"></div>
 <p class="empty" id="cardsEmpty" hidden></p>
+</section>
+
+<section class="panel" id="pedido" aria-labelledby="pedidoTitulo">
+<div class="section-head"><h2 id="pedidoTitulo">Serviços e pedidos</h2></div>
+<p class="hint" style="margin-bottom:14px">Escolha o que precisa, monte a mensagem e envie quando estiver pronto. Nada fica guardado nesta página e nenhum pedido é enviado sozinho.</p>
+<div class="servicos-grid">
+<div class="servico"><strong>Google + WhatsApp</strong><p>Comércio mais fácil de encontrar, com horário, fotos e botão de conversa.</p></div>
+<div class="servico"><strong>Catálogo com link</strong><p>Produtos e serviços numa página leve para compartilhar e abrir pelo celular.</p></div>
+<div class="servico"><strong>Página e organização</strong><p>Página simples, planilha, posts ou ajuda para organizar o atendimento.</p></div>
+</div>
+<form class="pedido-form" id="pedidoForm">
+<div class="cols">
+<div class="field"><label for="pedNome">Seu nome (opcional)</label><input id="pedNome" type="text" autocomplete="name" maxlength="60" placeholder="Como posso te chamar?"></div>
+<div class="field"><label for="pedTipo">O que você precisa?</label><select id="pedTipo">
+<option>Aparecer no Google e WhatsApp</option><option>Catálogo de produtos/serviços</option><option>Página simples</option><option>Planilha ou organização</option><option>Posts e vídeos</option><option>Outro pedido</option>
+</select></div>
+</div>
+<div class="field"><label for="pedMsg">Conte rapidinho</label><textarea id="pedMsg" maxlength="600" placeholder="Ex.: tenho uma lanchonete e quero mostrar o cardápio no WhatsApp."></textarea></div>
+<div class="cols">
+<div class="field"><label for="pedQuando">Melhor dia/horário para conversar (opcional)</label><input id="pedQuando" type="text" maxlength="60" placeholder="Ex.: amanhã depois das 18h"></div>
+<div class="field"><label for="pedContato">Como prefere a resposta? (opcional)</label><input id="pedContato" type="text" maxlength="80" placeholder="Ex.: pelo e-mail ou WhatsApp"></div>
+</div>
+<p class="hint">Não coloque senha, código, documento ou dados de pagamento. Horário informado é só preferência; a conversa só fica combinada depois da confirmação.</p>
+<p class="status" id="pedStatus" role="status" aria-live="polite"></p>
+<div class="row">
+<button class="btn" type="button" id="pedCopiar">Copiar mensagem</button>
+<button class="btn light" type="button" id="pedEmail">Enviar por e-mail</button>
+<button class="btn light" type="button" id="pedCompartilhar">Compartilhar portal</button>
+</div>
+</form>
 </section>
 <footer class="panel foot">
 <div class="foot-links">
@@ -866,7 +956,7 @@ const grid=$('favGrid');
 grid.textContent='';
 grid.classList.toggle('editing',editing);
 grid.dataset.tam=favTam;
-document.querySelectorAll('#favSize button').forEach(b=>b.classList.toggle('on',b.dataset.tam===favTam));
+document.querySelectorAll('#favSize button[data-tam]').forEach(b=>b.classList.toggle('on',b.dataset.tam===favTam));
 renderGuias();
 const vis=favs.filter(f=>guiaDe(f)===guiaAtiva);
 vis.forEach((f,idx)=>{
@@ -984,7 +1074,7 @@ return new Promise((resolve,reject)=>{const fr=new FileReader();fr.onload=()=>re
 }
 
 function setupFavDialog(){
-document.querySelectorAll('#favSize button').forEach(b=>b.addEventListener('click',()=>{favTam=b.dataset.tam;try{localStorage.setItem('fav_tamanho',favTam)}catch(e){}renderFavs()}));
+document.querySelectorAll('#favSize button[data-tam]').forEach(b=>b.addEventListener('click',()=>{favTam=b.dataset.tam;try{localStorage.setItem('fav_tamanho',favTam)}catch(e){}renderFavs()}));
 $('toggleEdit').addEventListener('click',()=>{editing=!editing;renderFavs()});
 ['favName','favUrl','favImage'].forEach(id=>$(id).addEventListener('input',()=>{if(id==='favImage'&&$('favImage').value.trim())pendingImage='';refreshPreview()}));
 $('favFile').addEventListener('change',async()=>{
@@ -1264,7 +1354,22 @@ a.href=link;
 a.target='_blank';
 a.rel='noopener';
 a.textContent=p.botao||'Abrir projeto';
-card.appendChild(a);
+const acts=document.createElement('div');
+acts.className='card-actions';
+acts.appendChild(a);
+const sh=document.createElement('button');
+sh.type='button';
+sh.className='btn light share-card';
+sh.textContent='↗';
+sh.title='Compartilhar '+(p.nome||'projeto');
+sh.setAttribute('aria-label','Compartilhar '+(p.nome||'projeto'));
+sh.addEventListener('click',async()=>{
+const dados={title:p.nome||'Portal Favoritos',text:(p.nome||'Projeto')+' — '+(p.descricao||''),url:link};
+try{if(navigator.share){await navigator.share(dados);return}}catch(e){if(e&&e.name==='AbortError')return}
+try{await navigator.clipboard.writeText(link);sh.textContent='✓';setTimeout(()=>sh.textContent='↗',1600)}catch(e){prompt('Copie o link do projeto:',link)}
+});
+acts.appendChild(sh);
+card.appendChild(acts);
 return card
 }
 function renderCards(list){
@@ -2206,6 +2311,47 @@ if(location.hash==='#admin') setTimeout(abrir,600);
      toca(v[1]);
    });
  });
+})();
+</script>
+
+<nav class="bottom-nav" aria-label="Navegação rápida">
+<a href="#searchForm">Buscar</a><a href="#favSection">Favoritos</a><a href="#showcase">Projetos</a><a href="#pedido">Pedido</a>
+</nav>
+<script>
+(function(){
+var b=document.getElementById('backupFavBtn');
+if(b)b.addEventListener('click',function(){var e=document.getElementById('exportBtn');if(e)e.click();});
+function textoPedido(){
+var nome=document.getElementById('pedNome').value.trim();
+var tipo=document.getElementById('pedTipo').value;
+var msg=document.getElementById('pedMsg').value.trim();
+var quando=document.getElementById('pedQuando').value.trim();
+var contato=document.getElementById('pedContato').value.trim();
+var linhas=['Olá, Alexandre! Vim pelo Portal Favoritos.'];
+if(nome)linhas.push('Meu nome é '+nome+'.');
+linhas.push('Preciso de: '+tipo+'.');
+if(msg)linhas.push(msg);
+if(quando)linhas.push('Melhor horário para conversar: '+quando+'.');
+if(contato)linhas.push('Prefiro resposta: '+contato+'.');
+return linhas.join('\n');
+}
+function status(t){document.getElementById('pedStatus').textContent=t;}
+document.getElementById('pedCopiar').addEventListener('click',async function(){
+var t=textoPedido();
+try{await navigator.clipboard.writeText(t);status('Mensagem copiada. Agora é só colar onde quiser enviar.');}
+catch(e){prompt('Copie a mensagem:',t);}
+});
+document.getElementById('pedEmail').addEventListener('click',function(){
+var assunto=encodeURIComponent('Pedido pelo Portal Favoritos');
+var corpo=encodeURIComponent(textoPedido());
+location.href='mailto:morchemarques@gmail.com?subject='+assunto+'&body='+corpo;
+});
+document.getElementById('pedCompartilhar').addEventListener('click',async function(){
+var dados={title:'Portal Favoritos',text:'Busca, favoritos e projetos em um só lugar.',url:'https://morchemarques.github.io/portal-favoritos/'};
+try{if(navigator.share){await navigator.share(dados);return;}}catch(e){if(e&&e.name==='AbortError')return;}
+try{await navigator.clipboard.writeText(dados.url);status('Link do portal copiado.');}
+catch(e){prompt('Copie o link do portal:',dados.url);}
+});
 })();
 </script>
 </body>
