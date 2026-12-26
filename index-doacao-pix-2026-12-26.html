@@ -1,0 +1,2394 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#5c4033">
+<meta name="description" content="Portal pessoal com busca, favoritos e vitrine de projetos.">
+<!-- seo-2026-12-15 -->
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://morchemarques.github.io/portal-favoritos/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Portal Favoritos">
+<meta property="og:title" content="Portal Favoritos — Busca, favoritos e projetos">
+<meta property="og:description" content="Portal pessoal com busca, favoritos e vitrine de projetos.">
+<meta property="og:url" content="https://morchemarques.github.io/portal-favoritos/">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Portal Favoritos">
+<meta name="twitter:description" content="Portal pessoal com busca, favoritos e vitrine de projetos.">
+<!-- google-site-verification: cole aqui o codigo do Search Console -->
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Portal Favoritos","url":"https://morchemarques.github.io/portal-favoritos/","inLanguage":"pt-BR","description":"Portal pessoal com busca, favoritos e vitrine de projetos."}</script>
+<title>Portal Favoritos</title>
+<link rel="icon" type="image/svg+xml" href="icon.svg">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="manifest" href="manifest.json">
+<style>
+:root{--bg-default:linear-gradient(135deg,#f5f7fa 0%,#c3cfe2 100%);--bg-image:none;--brand:#5c4033;--brand-soft:#f0e4da;--text:#1f2937;--muted:#5b6472;--line:#d9dee7;--panel:rgba(255,255,255,.78);--danger:#b42318;--ok:#146c43}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;min-height:100vh;color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background-color:#c3cfe2;background-image:var(--bg-image),var(--bg-default);background-size:cover;background-position:center;background-attachment:fixed;background-repeat:no-repeat}
+.wrap{width:min(100%,980px);margin:0 auto;padding:18px 16px 40px;display:grid;gap:18px}
+.panel{padding:18px;border-radius:20px;background:var(--panel);box-shadow:0 10px 30px rgba(31,41,55,.12);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+.top{position:relative;display:grid;gap:16px;padding:22px 20px;overflow:hidden;color:#fff;background:radial-gradient(circle at 92% -10%,rgba(240,176,80,.55) 0,rgba(240,176,80,0) 45%),radial-gradient(circle at -5% 120%,rgba(255,255,255,.18) 0,rgba(255,255,255,0) 50%),linear-gradient(135deg,#2e1f18 0%,#5c4033 55%,#8a5a3c 100%);border:1px solid rgba(255,255,255,.18);box-shadow:0 16px 40px rgba(46,31,24,.45),inset 0 1px 0 rgba(255,255,255,.2)}
+.top::after{content:"";position:absolute;right:-40px;bottom:-60px;width:180px;height:180px;border-radius:50%;border:1px solid rgba(255,255,255,.14);box-shadow:0 0 0 22px rgba(255,255,255,.04),0 0 0 44px rgba(255,255,255,.03);pointer-events:none}
+.top>*{position:relative;z-index:1}
+.top-tools{display:flex;flex-direction:column;gap:8px;flex:none}.top-row{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{display:flex;align-items:center;gap:14px;min-width:0}
+.logo{flex:none;display:grid;place-items:center;width:52px;height:52px;border-radius:16px;background:linear-gradient(145deg,#f7c873,#d98e2b);color:#3b2a21;box-shadow:0 6px 16px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.55)}
+.logo svg{width:28px;height:28px}
+.brand-text{min-width:0}
+.sub{margin:3px 0 0;color:rgba(255,255,255,.78);font-size:13px;line-height:1.35}
+.actions{display:flex;flex-wrap:wrap;gap:8px}
+.pill{display:inline-flex;align-items:center;gap:8px;min-height:42px;padding:0 16px;border:1px solid rgba(255,255,255,.28);border-radius:999px;background:rgba(255,255,255,.14);color:#fff;font-size:14px;font-weight:700;text-decoration:none;cursor:pointer;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);transition:transform .15s ease,background .15s ease}
+.pill:hover,.pill:focus-visible{background:rgba(255,255,255,.26);transform:translateY(-1px);outline:none}
+.pill svg{width:18px;height:18px;flex:none}
+.pill.main{background:linear-gradient(145deg,#f7c873,#d98e2b);border-color:transparent;color:#3b2a21;box-shadow:0 6px 16px rgba(217,142,43,.4)}
+.pill.main:hover,.pill.main:focus-visible{background:linear-gradient(145deg,#fbd488,#e39a35)}
+.top h1{margin:0;color:#fff;font-size:clamp(24px,6vw,32px);font-weight:800;letter-spacing:-.4px;line-height:1.1;text-shadow:0 2px 8px rgba(0,0,0,.3)}
+button,select,input{font:inherit}
+.icon-btn{display:grid;place-items:center;flex:none;width:44px;height:44px;border:1px solid var(--line);border-radius:12px;background:#fff;color:var(--brand);cursor:pointer}
+.top .icon-btn{border-color:rgba(255,255,255,.28);background:rgba(255,255,255,.14);color:#fff;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.top .icon-btn:hover,.top .icon-btn:focus-visible{background:rgba(255,255,255,.26);outline:none}
+.icon-btn svg{width:22px;height:22px}
+.search{display:grid;grid-template-columns:auto 1fr auto;gap:10px}
+.search select,.search input{min-height:48px;padding:0 14px;border:1px solid var(--line);border-radius:12px;background:#fff;color:var(--text);min-width:0}
+.search select{max-width:150px}
+.btn{min-height:48px;padding:0 20px;border:0;border-radius:12px;background:var(--brand);color:#fff;font-weight:700;cursor:pointer}
+.btn.light{background:#fff;color:var(--brand);border:1px solid var(--line)}
+.btn.danger{background:#fff;color:var(--danger);border:1px solid #f0c8c4}
+.btn.small{min-height:38px;padding:0 14px;font-size:14px}
+.section-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px}
+.section-head h2{margin:0;font-size:19px;color:var(--brand)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:14px}
+.tile{position:relative;display:grid;justify-items:center;gap:8px;padding:12px 6px;border:0;border-radius:16px;background:transparent;color:var(--text);text-decoration:none;cursor:pointer;text-align:center}
+.tile:hover,.tile:focus-visible{background:rgba(255,255,255,.7);outline:none}
+.tile .ico{width:60px;height:60px;border-radius:16px;background:#fff;box-shadow:0 4px 12px rgba(31,41,55,.15);object-fit:cover;display:grid;place-items:center;overflow:hidden}
+.tile .ico.letter{background:var(--brand);color:#fff;font-size:26px;font-weight:700}
+.tile span{max-width:100%;font-size:13px;line-height:1.25;overflow-wrap:anywhere;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.tile.add .ico{background:transparent;border:2px dashed #8f9aad;box-shadow:none;color:#5b6472}
+.tile.add .ico svg{width:26px;height:26px}
+.editing .tile .ico{animation:wiggle .35s ease-in-out infinite alternate}
+.editing .tile.add{display:none}.tile .mvrow{display:flex;gap:6px;justify-content:center}.tile .mv{width:34px;height:30px;border:1px solid rgba(217,142,43,.55);border-radius:9px;background:#fff;color:#7a4a10;font-size:15px;font-weight:700;line-height:1;cursor:pointer;padding:0}.tile .mv:disabled{opacity:.3;cursor:default}
+@keyframes wiggle{from{transform:rotate(-2deg)}to{transform:rotate(2deg)}}
+@media (prefers-reduced-motion:reduce){.editing .tile .ico{animation:none}}
+.empty{margin:0;color:var(--muted);font-size:14px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:16px}
+.card{display:grid;grid-template-rows:auto 1fr auto;gap:12px;padding:16px;border:1px solid var(--line);border-radius:18px;background:#fff}
+.card-head{display:flex;align-items:center;gap:12px}
+.card-head .ico{width:56px;height:56px;flex:none;border-radius:14px;object-fit:cover;background:var(--brand-soft);display:grid;place-items:center;overflow:hidden}
+.card-head .ico.letter{background:var(--brand);color:#fff;font-size:24px;font-weight:700}
+.card h3{margin:0;font-size:17px}
+.card p{margin:0;color:var(--muted);font-size:14px;line-height:1.5}
+.badges{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.badge{padding:4px 10px;border-radius:999px;background:var(--brand-soft);color:var(--brand);font-size:12px;font-weight:700}
+.badge.ok{background:#dff3e8;color:var(--ok)}
+.card .btn{display:grid;place-items:center;text-decoration:none;text-align:center}
+dialog{width:min(92vw,460px);max-height:90vh;overflow:auto;padding:0;border:0;border-radius:20px;background:#fff;color:var(--text);box-shadow:0 20px 60px rgba(0,0,0,.35)}
+dialog::backdrop{background:rgba(15,23,42,.5)}
+.dlg{display:grid;gap:14px;padding:22px}
+.dlg h2{margin:0;color:var(--brand);font-size:20px}
+.dlg h3{margin:6px 0 0;font-size:15px;color:var(--brand)}
+.field{display:grid;gap:6px}
+.field label{font-size:14px;font-weight:700}
+.field input[type=text],.field input[type=url]{min-height:46px;padding:0 12px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--text)}
+.field input[type=file]{font-size:14px}
+.hint{margin:0;color:var(--muted);font-size:13px;line-height:1.45}
+.row{display:flex;flex-wrap:wrap;gap:10px}
+.row .btn{flex:1 1 130px}
+.preview{display:flex;align-items:center;gap:12px}
+.preview .ico{width:56px;height:56px;border-radius:14px;object-fit:cover;background:var(--brand-soft);display:grid;place-items:center;overflow:hidden}
+.preview .ico.letter{background:var(--brand);color:#fff;font-size:24px;font-weight:700}
+.status{min-height:18px;margin:0;font-size:13px;color:var(--muted)}
+.status.bad{color:var(--danger)}
+.status.good{color:var(--ok)}
+.presets{display:grid;grid-template-columns:repeat(auto-fill,minmax(84px,1fr));gap:10px}
+.preset{position:relative;display:flex;align-items:flex-end;aspect-ratio:3/4;padding:6px;border:3px solid transparent;border-radius:12px;background-color:#c3cfe2;background-size:cover;background-position:center;color:#fff;font-size:12px;font-weight:700;text-align:left;text-shadow:0 1px 3px rgba(0,0,0,.7);cursor:pointer;outline:1px solid var(--line)}
+.preset.default{background-image:var(--bg-default);color:#1f2937;text-shadow:none}
+.preset.active{border-color:var(--brand);outline-color:var(--brand)}
+.featured{border:2px solid var(--brand)}
+.fav-panel{position:relative;padding:20px 18px 22px;border:2px solid #e3a444;background:linear-gradient(160deg,rgba(255,250,240,.96) 0%,rgba(253,236,205,.92) 100%);box-shadow:0 14px 36px rgba(217,142,43,.35),0 0 0 5px rgba(247,200,115,.28)}
+.fav-panel::before{content:"";position:absolute;left:18px;right:18px;top:-2px;height:5px;border-radius:0 0 6px 6px;background:linear-gradient(90deg,#f7c873,#d98e2b,#f7c873)}
+.fav-title{display:flex;align-items:center;gap:10px}
+.fav-title .star{display:grid;place-items:center;width:36px;height:36px;border-radius:12px;background:linear-gradient(145deg,#f7c873,#d98e2b);color:#3b2a21;box-shadow:0 4px 10px rgba(217,142,43,.4)}
+.fav-title .star svg{width:20px;height:20px}
+.fav-panel .section-head h2{font-size:22px;font-weight:800;color:#3b2a21}
+.fav-panel .btn.light{border-color:#e3a444;color:#7a4a12;background:#fffaf0}
+.favSep{grid-column:1/-1;display:flex;align-items:center;gap:8px;color:#7a4a12;font-size:13px;font-weight:800;padding:2px 0}.favSep .line{flex:1;height:2px;border-radius:2px;background:rgba(217,142,43,.55)}.favSep .mv{flex:none}.tile.addsep{background:transparent;border:2px dashed #d9a85c;box-shadow:none}.tile.addsep .ico{border-color:#d98e2b;color:#9a5d12}.favSize{display:flex;align-items:center;gap:6px;margin:0 0 12px;color:#7a4a12;font-size:13px;font-weight:800}.favSize button{min-height:32px;padding:0 10px;border-radius:10px;border:1px solid #e3a444;background:#fffaf0;color:#7a4a12;font-size:12px;font-weight:800;cursor:pointer}.favSize button.on{background:linear-gradient(180deg,#f7c873,#d98e2b);color:#3b2a21;border-color:#d98e2b}
+#favGrid[data-tam="p"]{grid-template-columns:repeat(auto-fill,minmax(72px,1fr));gap:8px}#favGrid[data-tam="p"] .tile{padding:8px 4px;gap:5px}#favGrid[data-tam="p"] .tile .ico{width:40px;height:40px;border-radius:12px}#favGrid[data-tam="p"] .tile .ico.letter{font-size:18px}#favGrid[data-tam="p"] .tile span{font-size:11px}#favGrid[data-tam="p"] .tile.add .ico svg{width:20px;height:20px}
+#favGrid[data-tam="g"]{grid-template-columns:repeat(auto-fill,minmax(132px,1fr));gap:16px}#favGrid[data-tam="g"] .tile{padding:16px 8px;gap:10px}#favGrid[data-tam="g"] .tile .ico{width:88px;height:88px;border-radius:22px}#favGrid[data-tam="g"] .tile .ico.letter{font-size:36px}#favGrid[data-tam="g"] .tile span{font-size:15px}#favGrid[data-tam="g"] .tile.add .ico svg{width:34px;height:34px}
+.favTabs{display:flex;gap:8px;margin:0 0 14px;flex-wrap:wrap}.favTab{flex:1;min-width:84px;min-height:38px;padding:0 10px;border-radius:12px;border:1px solid #e3a444;background:#fffaf0;color:#7a4a12;font-size:14px;font-weight:800;cursor:pointer}.favTab.on{background:linear-gradient(180deg,#f7c873,#d98e2b);color:#3b2a21;border-color:#d98e2b}.fav-panel .tile{background:rgba(255,255,255,.7);border:1px solid rgba(227,164,68,.35);box-shadow:0 3px 10px rgba(217,142,43,.15)}
+.fav-panel .tile:hover,.fav-panel .tile:focus-visible{background:#fff;border-color:#d98e2b}
+.fav-panel .tile.add{background:transparent;border:2px dashed #d9a85c;box-shadow:none}
+.fav-panel .tile.add .ico{border-color:#d98e2b;color:#9a5d12}
+.fav-panel .empty{color:#7a4a12}
+.featured .card{border-color:var(--brand-soft);background:#fffaf5}
+.featured .card .btn{min-height:52px;font-size:17px}
+.dlg>*,.sync-box>*{min-width:0}
+.section-head .row{flex-wrap:nowrap;gap:8px}
+.section-head .row .btn{flex:none}
+.code-input{width:100%}
+.sync-box{display:grid;gap:10px;padding:14px;border:1px solid var(--line);border-radius:14px;background:#fafbfd}
+.sync-box h3{margin:0}
+.code-show{padding:14px;border-radius:12px;background:var(--brand-soft);color:var(--brand);font-size:34px;font-weight:800;letter-spacing:8px;text-align:center}
+.code-input{display:block;min-height:50px;padding:0 12px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--text);font-size:24px;letter-spacing:6px;text-align:center}
+.approve{display:grid;gap:10px;padding:14px;border:2px solid var(--brand);border-radius:14px;background:#fffaf5}
+.approve p{margin:0;font-size:15px;line-height:1.5}
+.foot{display:grid;gap:10px;justify-items:center;text-align:center}
+.foot-links{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 18px}
+.foot-link{padding:6px 4px;border:0;background:transparent;color:var(--brand);font-size:14px;font-weight:700;text-decoration:underline;cursor:pointer}
+.foot small{color:var(--muted);font-size:13px}
+.legal h3{margin:12px 0 4px}
+.legal p,.legal li{margin:0;color:#374151;font-size:14px;line-height:1.6}
+.legal ul{margin:0;padding-left:20px;display:grid;gap:4px}
+.help h3{margin:10px 0 4px}
+.help p,.help li{margin:0;color:#374151;font-size:14px;line-height:1.55}
+.help ul{margin:0;padding-left:20px;display:grid;gap:4px}
+hr{width:100%;border:0;border-top:1px solid var(--line);margin:4px 0}
+[hidden]{display:none!important}
+@media (max-width:520px){.search{grid-template-columns:1fr auto}.search select{grid-column:1 / -1;max-width:none}}
+
+/* Cabeçalho discreto e recolhível */
+.top{gap:0;padding:12px 14px}
+.top::after{opacity:.6}
+.logo{width:36px;height:36px;border-radius:11px}
+.logo svg{width:20px;height:20px}
+.brand{gap:10px;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.top h1{font-size:clamp(17px,4.6vw,20px);font-weight:700;letter-spacing:-.2px;text-shadow:0 1px 4px rgba(0,0,0,.3)}
+.sub{display:none;font-size:12px}
+.top.open .sub{display:block}
+.top-tools{flex-direction:row;align-items:center;gap:8px}
+.top .icon-btn{width:38px;height:38px;border-radius:11px}
+.top .icon-btn svg{width:20px;height:20px}
+#toggleMenu svg{transition:transform .25s ease}
+.top.open #toggleMenu svg{transform:rotate(180deg)}
+.actions-wrap{display:grid;grid-template-rows:0fr;transition:grid-template-rows .25s ease}
+.top.open .actions-wrap{grid-template-rows:1fr}
+.actions-inner{min-height:0;overflow:hidden;visibility:hidden;transition:visibility 0s linear .25s}
+.top.open .actions-inner{visibility:visible;transition-delay:0s}
+.actions{padding-top:14px}
+@media (prefers-reduced-motion:reduce){.actions-wrap,.actions-inner,#toggleMenu svg{transition:none}}
+  /* ===== Gatinho na casinha, antes do título ===== */
+          .nn-gato{position:relative;flex:none;width:118px;margin:0;background:none;border:0;padding:0;cursor:pointer;-webkit-tap-highlight-color:transparent;z-index:3;display:flex;flex-direction:column;align-items:center}
+  .nn-gato:focus-visible{outline:3px solid #d98e2b;outline-offset:2px;border-radius:16px}
+  .nn-gato svg{width:118px;height:104px;display:block;overflow:visible;filter:drop-shadow(0 4px 8px rgba(29,70,48,.25))}
+  .nn-gato-balao{display:block;min-height:2.1em;max-width:118px;margin-top:1px;background:#fff;color:#5b6472;border:1px solid #d9dee7;border-radius:12px;padding:3px 8px;font-size:.72rem;font-style:italic;line-height:1.25;box-shadow:0 4px 12px rgba(31,41,55,.18);opacity:0;transform:translateY(-2px);transition:opacity .35s ease,transform .35s ease;pointer-events:none;text-align:center}
+  .nn-gato-balao.mostra{opacity:.97;transform:none}
+  .nn-gato .g-inteiro{transform-origin:62px 102px;transition:transform .7s ease,opacity .7s ease}
+  .nn-gato .g-corpo{transform-origin:62px 94px;animation:nnGatoRespira 3.6s ease-in-out infinite}
+  @keyframes nnGatoRespira{0%,100%{transform:scale(1,1)}50%{transform:scale(1.02,.97)}}
+  .nn-gato .g-rabo{transform-origin:80px 98px;animation:nnRabo 2.4s ease-in-out infinite}
+  @keyframes nnRabo{0%,100%{transform:rotate(-7deg)}50%{transform:rotate(13deg)}}
+  .nn-gato.g-sai .g-inteiro{transform:translateX(17px)}
+  .nn-gato.g-entra .g-inteiro{transform:translateY(7px) scale(.7);opacity:.3}
+  .nn-gato.g-espreguica .g-inteiro{transform:scale(1.16,.86) rotate(-3deg)}
+  .nn-gato.g-espreguica .g-pata-frente{transform:translateX(-9px)}
+  .nn-gato .g-pata-frente{transition:transform .45s ease}
+  .nn-gato.g-rola .g-inteiro{animation:nnRola 1.7s ease-in-out}
+  @keyframes nnRola{0%{transform:rotate(0)}35%{transform:rotate(-24deg) translateX(-6px)}70%{transform:rotate(16deg) translateX(7px)}100%{transform:rotate(0)}}
+  .nn-gato.g-caca .g-inteiro{animation:nnBote 1.15s ease-in-out 2}
+  @keyframes nnBote{0%,100%{transform:translate(0,0)}45%{transform:translate(11px,-13px) rotate(7deg)}}
+  .nn-gato .g-orelha{transition:transform .18s ease}
+  .nn-gato .g-orelha-e{transform-origin:50px 58px}.nn-gato .g-orelha-d{transform-origin:74px 58px}
+  .nn-gato.g-orelha-mexe .g-orelha-e{transform:rotate(-10deg)}
+  .nn-gato.g-orelha-mexe .g-orelha-d{transform:rotate(10deg)}
+  .nn-gato .g-palpebra{transform:scaleY(0);transform-origin:62px 68px;transition:transform .16s ease}
+  .nn-gato.g-pisca .g-palpebra,.nn-gato.g-dorme .g-palpebra{transform:scaleY(1)}
+  .nn-gato.g-pisca-devagar .g-palpebra{transform:scaleY(1);transition:transform .55s ease}
+  .nn-gato .g-pupila{transition:transform .12s ease-out}
+  .nn-gato .g-pupila ellipse{transition:rx .45s ease}
+  .nn-gato.g-dilata .g-pupila ellipse{rx:4.6}
+  .nn-gato .g-boca-aberta{opacity:0;transform-origin:62px 79px;transform:scale(.4);transition:all .25s ease}
+  .nn-gato.g-mia .g-boca-aberta,.nn-gato.g-boceja .g-boca-aberta{opacity:1;transform:scale(1)}
+  .nn-gato.g-boceja .g-boca-aberta{transform:scale(1.7)}
+  .nn-gato .g-lingua{opacity:0;transform-origin:62px 80px;transform:scaleY(.3);transition:all .2s ease}
+  .nn-gato.g-lambe .g-lingua{opacity:1;transform:scaleY(1)}
+  .nn-gato .g-patinha{transform-origin:82px 96px;transition:transform .35s ease}
+  .nn-gato.g-lambe .g-patinha{transform:translate(-11px,-17px) rotate(-14deg)}
+  .nn-gato .g-borboleta{opacity:0;transform-origin:104px 30px}
+  .nn-gato.g-caca .g-borboleta{opacity:1;animation:nnBorboleta 2.6s ease-in-out infinite}
+  @keyframes nnBorboleta{0%,100%{transform:translate(0,0) rotate(-6deg)}30%{transform:translate(-20px,-13px) rotate(8deg)}60%{transform:translate(4px,-22px) rotate(-10deg)}}
+  .nn-gato .g-zzz{opacity:0;font:700 12px Georgia,serif;fill:#5b6472}
+  .nn-gato.g-dorme .g-zzz{opacity:1;animation:nnZzz 2.2s ease-in-out infinite}
+  .nn-gato.g-dorme .g-inteiro{transform:scale(.88,.74)}
+  .nn-gato.g-dorme .g-rabo{animation-duration:5s}
+  @keyframes nnZzz{0%,100%{transform:translateY(0);opacity:.45}50%{transform:translateY(-5px);opacity:1}}
+  .nn-gato .g-coracao{opacity:0;transform-origin:94px 44px}
+  .nn-gato.g-ama .g-coracao{opacity:1;animation:nnCoracao 1.4s ease-out}
+  @keyframes nnCoracao{0%{transform:translateY(6px) scale(.6);opacity:0}35%{opacity:1}100%{transform:translateY(-14px) scale(1.1);opacity:0}}
+  .nn-gato.g-ronrona svg{animation:nnRonrona .16s ease-in-out 14}
+  @keyframes nnRonrona{0%,100%{transform:translateX(0)}50%{transform:translateX(.7px)}}
+  /* bichinhos visitantes da casinha */
+  .nn-gato .g-bichinho{opacity:0;transition:opacity .35s ease;pointer-events:none}
+  .nn-gato.g-visita-abelha .g-abelhinha,.nn-gato.g-visita-joaninha .g-joaninha,
+  .nn-gato.g-visita-passarinho .g-passarinho,.nn-gato.g-visita-ratinho .g-ratinho,
+  .nn-gato.g-visita-peixinho .g-peixinho{opacity:1}
+  .nn-gato .g-abelhinha{transform-origin:16px 30px}
+  .nn-gato.g-visita-abelha .g-abelhinha{animation:nnAbelha 3.2s ease-in-out infinite}
+  @keyframes nnAbelha{0%,100%{transform:translate(0,0)}25%{transform:translate(14px,-9px)}55%{transform:translate(26px,3px)}80%{transform:translate(10px,9px)}}
+  .nn-gato .g-asa{transform-origin:center;animation:nnAsa .14s ease-in-out infinite alternate}
+  @keyframes nnAsa{from{transform:scaleY(.55)}to{transform:scaleY(1.15)}}
+  .nn-gato .g-joaninha{transform-origin:27px 90px}
+  .nn-gato.g-visita-joaninha .g-joaninha{animation:nnJoaninha 3.6s ease-in-out infinite}
+  @keyframes nnJoaninha{0%,100%{transform:translate(0,0) rotate(-4deg)}50%{transform:translate(9px,-6px) rotate(7deg)}}
+  .nn-gato .g-passarinho{transform-origin:98px 18px}
+  .nn-gato.g-visita-passarinho .g-passarinho{animation:nnPassarinho 1.15s ease-in-out infinite}
+  @keyframes nnPassarinho{0%,100%{transform:translateY(0) rotate(0)}35%{transform:translateY(-4px) rotate(-5deg)}65%{transform:translateY(0) rotate(4deg)}}
+  .nn-gato .g-nota{opacity:0;font:700 11px Georgia,serif;fill:#0369a1}
+  .nn-gato.g-visita-passarinho .g-nota{animation:nnNota 1.6s ease-out infinite}
+  @keyframes nnNota{0%{transform:translateY(3px);opacity:0}35%{opacity:1}100%{transform:translateY(-9px);opacity:0}}
+  .nn-gato .g-ratinho{transform:translateX(-9px);transition:opacity .35s ease,transform .5s ease}
+  .nn-gato.g-visita-ratinho .g-ratinho{transform:translateX(0);animation:nnRatinho .5s ease-in-out 5 alternate}
+  @keyframes nnRatinho{from{transform:translateX(0)}to{transform:translateX(2.5px)}}
+  .nn-gato .g-peixinho{transform-origin:104px 100px}
+  .nn-gato.g-visita-peixinho .g-peixe-pula{animation:nnPeixe 1.5s ease-in-out infinite}
+  @keyframes nnPeixe{0%,100%{transform:translateY(0) rotate(0)}45%{transform:translateY(-11px) rotate(-16deg)}70%{transform:translateY(-4px) rotate(10deg)}}
+  .nn-gato.g-visita-peixinho .g-gotinha{animation:nnGotinha 1.5s ease-out infinite}
+  @keyframes nnGotinha{0%,55%{transform:translateY(0);opacity:0}70%{opacity:1}100%{transform:translateY(-7px);opacity:0}}
+  @media (max-width:640px){
+                        .nn-gato{width:82px}
+    .nn-gato svg{width:82px;height:73px}
+    .nn-gato-balao{max-width:82px;font-size:.64rem;min-height:2.4em}
+  }
+  @media (prefers-reduced-motion: reduce){
+    .nn-gato .g-corpo,.nn-gato .g-rabo,.nn-gato.g-caca .g-borboleta,.nn-gato.g-dorme .g-zzz,.nn-gato.g-ama .g-coracao,.nn-gato.g-ronrona svg,.nn-gato.g-rola .g-inteiro,.nn-gato.g-caca .g-inteiro,.nn-gato .g-bichinho,.nn-gato .g-asa,.nn-gato .g-nota,.nn-gato .g-peixe-pula,.nn-gato .g-gotinha{animation:none!important}
+    .nn-gato *{transition:none!important}
+  }
+
+  /* ===== Animações, confete/tempero e clima da cidade ===== */
+
+/* ===== Casinha do gato + administrador (2026-12-15) ===== */
+.brand{align-items:flex-start}
+.brand-text{padding-top:10px}
+.nn-gato{width:96px}
+.nn-gato svg{width:96px;height:85px}
+.nn-gato-balao{max-width:96px;background:#fff;color:#5b6472}
+@media (max-width:520px){.nn-gato{width:76px}.nn-gato svg{width:76px;height:68px}.nn-gato-balao{max-width:76px;font-size:.62rem}.brand{gap:8px}.brand-text{padding-top:6px}.top h1{font-size:clamp(16px,5vw,20px)}}
+.pill.admin{background:rgba(255,255,255,.14)}
+.adm-list{display:grid;gap:10px}
+.adm-item{display:flex;gap:10px;align-items:center;padding:10px;border:1px solid var(--line);border-radius:14px;background:#fafbfd}
+.adm-item .info{flex:1;min-width:0}
+.adm-item strong{display:block;font-size:15px}
+.adm-item small{color:var(--muted);overflow-wrap:anywhere}
+.adm-item .acts{display:flex;gap:6px;flex-wrap:wrap}
+.adm-item button{min-height:36px;padding:0 10px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--brand);font-weight:700;cursor:pointer}
+.adm-item button.del{color:var(--danger);border-color:#f0c8c4}
+.field select,.field textarea{min-height:46px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--text);font:inherit}
+.field input[type=email],.field input[type=password]{min-height:46px;padding:0 12px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--text)}
+.check{display:flex;gap:8px;align-items:center;font-size:14px;font-weight:700}
+.card{transition:transform .2s ease,box-shadow .2s ease}
+@media (hover:hover){.card:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(31,41,55,.14)}}
+@media (prefers-reduced-motion:reduce){.card{transition:none}.card:hover{transform:none}}
+
+
+/* ===== Cabeçalho largura toda (2026-12-15) ===== */
+.top{padding:16px 18px}
+.top-row{width:100%;align-items:flex-start;gap:10px}
+.brand{flex:1 1 auto;min-width:0;align-items:center;gap:14px}
+.hero-intro-texto{flex:1 1 auto;min-width:0}
+.kicker{margin:0 0 4px;color:#f7c873;font-size:12.5px;font-weight:800;letter-spacing:.6px;text-transform:uppercase;line-height:1.4}
+.brand-text{padding-top:0}
+.top h1{font-size:clamp(26px,5vw,38px);line-height:1.05;white-space:nowrap}
+.top .sub{display:block;margin-top:5px;font-size:14px;color:rgba(255,255,255,.85)}
+.top-tools{flex:none;align-self:flex-start;padding-top:4px}
+.actions{width:100%}
+@media (max-width:520px){
+ .top{padding:14px}
+ .brand{gap:10px}
+ .nn-gato{width:82px}.nn-gato svg{width:82px;height:73px}.nn-gato-balao{max-width:82px}
+ .kicker{font-size:10.5px;letter-spacing:.3px}
+ .top h1{font-size:clamp(21px,6.2vw,26px)}
+ .top .sub{font-size:12.5px}
+ .top-tools{flex-direction:column;gap:6px}
+}
+@media (max-width:360px){.top h1{white-space:normal}.nn-gato{width:72px}.nn-gato svg{width:72px;height:64px}}
+
+/* ===== Cabeçalho refeito (2026-12-15): casinha + texto, botões sem sobrepor ===== */
+.top{display:block;padding:16px 18px}
+.top-row{display:flex;flex-wrap:wrap;align-items:flex-start;gap:10px 12px;width:100%}
+.brand{display:flex;align-items:center;gap:14px;flex:1 1 300px;min-width:0;max-width:100%}
+.hero-intro-texto{flex:1 1 auto;min-width:0}
+.kicker{margin:0 0 5px;color:#f7c873;font-size:12.5px;font-weight:800;letter-spacing:.6px;text-transform:uppercase;line-height:1.45;overflow-wrap:break-word}
+.brand-text{padding-top:0;min-width:0}
+.top h1{margin:0;font-size:clamp(26px,5vw,38px);line-height:1.08;white-space:normal;overflow-wrap:break-word}
+.top .sub{display:block;margin:6px 0 0;font-size:14px;line-height:1.4;color:rgba(255,255,255,.86)}
+.top-tools{display:flex;flex-direction:row;align-items:center;gap:8px;flex:none;margin-left:auto;padding-top:2px}
+.actions-wrap{width:100%}
+@media (max-width:640px){
+ .top{padding:14px}
+ .top-row{flex-direction:column;flex-wrap:nowrap;gap:8px}
+ .brand{flex:none;width:100%;gap:12px;align-items:center}
+ .nn-gato{width:84px;flex:none}
+ .nn-gato svg{width:84px;height:75px}
+ .nn-gato-balao{max-width:84px}
+ .kicker{font-size:11px;letter-spacing:.4px}
+ .top h1{font-size:27px}
+ .top .sub{font-size:13.5px}
+ .top-tools{margin-left:0;align-self:flex-end;padding-top:0}
+ .top .icon-btn{width:40px;height:40px}
+}
+@media (max-width:360px){
+ .nn-gato{width:72px}
+ .nn-gato svg{width:72px;height:64px}
+ .nn-gato-balao{max-width:72px}
+ .top h1{font-size:24px}
+}
+
+/* ===== Botões do topo escondidos num botão só (2026-12-15) ===== */
+.top{position:relative}
+.kicker{padding-right:46px}
+.top-tools{position:absolute;top:10px;right:10px;margin:0;padding:0;z-index:30}
+.top-tools-btn{display:grid;place-items:center;width:34px;height:34px;padding:0;border:1px solid rgba(255,255,255,.35);border-radius:10px;background:rgba(255,255,255,.14);color:#fff;font-size:20px;line-height:1;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.top-tools-btn:active{transform:scale(.94)}
+.top-tools-panel{display:flex;flex-direction:row;gap:6px;width:max-content;margin:8px 0 0 auto;padding:6px;border:1px solid rgba(255,255,255,.28);border-radius:14px;background:rgba(43,28,18,.55)}
+.top-tools-panel[hidden]{display:none!important}
+.top .top-tools-panel .icon-btn{width:34px;height:34px;border-radius:10px;background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.3);color:#fff}
+.top .top-tools-panel .icon-btn svg{width:18px;height:18px}
+.top .top-tools-panel .icon-btn[hidden]{display:none!important}
+@media (max-width:640px){
+ .top-tools{top:8px;right:8px}
+}
+
+/* ===== Portal Favoritos 2026-12-25 ===== */
+.skip-link{position:absolute;left:12px;top:-60px;z-index:100;background:#fff;color:#3b2a21;padding:12px 16px;border-radius:12px;font-weight:800}
+.skip-link:focus{top:12px}
+
+.quick-nav{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.quick-nav a{display:grid;place-items:center;min-height:48px;padding:8px 4px;border-radius:14px;background:rgba(255,255,255,.82);border:1px solid var(--line);color:var(--brand);font-size:13px;font-weight:800;text-align:center;text-decoration:none;box-shadow:0 4px 14px rgba(31,41,55,.08)}
+.quick-nav a:focus-visible,.btn:focus-visible,.pill:focus-visible,.favTab:focus-visible,.favSize button:focus-visible{outline:3px solid #d98e2b;outline-offset:2px}
+.card-actions{display:grid;grid-template-columns:1fr auto;gap:8px}
+.card-actions .share-card{min-width:52px;padding:0 14px}
+.servicos-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:16px}
+.servico{padding:14px;border:1px solid var(--line);border-radius:16px;background:#fffaf5}
+.servico strong{display:block;color:var(--brand);margin-bottom:6px}
+.servico p{margin:0;color:var(--muted);font-size:13.5px;line-height:1.45}
+.pedido-form{display:grid;gap:12px}
+.pedido-form .cols{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.pedido-form textarea{min-height:96px;resize:vertical}
+.pedido-form input,.pedido-form select,.pedido-form textarea{width:100%;min-height:48px;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:#fff;color:var(--text);font:inherit}
+.bottom-nav{display:none}
+@media (max-width:640px){
+ body{padding-bottom:76px}
+ .wrap{padding:12px 12px 28px;gap:14px}
+ .panel{padding:16px;border-radius:18px}
+ .top{padding:16px}
+ .brand{gap:10px}
+ .nn-gato{width:72px}.nn-gato svg{width:72px;height:64px}.nn-gato-balao{max-width:72px}
+ .kicker{font-size:11px;padding-right:42px}
+ .top h1{font-size:26px}
+ .top .sub{font-size:13px}
+ .actions .pill{min-height:48px;flex:1 1 42%;justify-content:center}
+ .search{grid-template-columns:1fr auto;grid-template-areas:"q b" "e e";gap:8px;padding:12px}
+ .search input{grid-area:q;min-height:52px;font-size:16px}
+ .search .btn{grid-area:b;min-height:52px;padding:0 16px}
+ .search select{grid-area:e;max-width:none;min-height:44px}
+ .fav-panel{border-width:1px;box-shadow:0 8px 24px rgba(217,142,43,.22)}
+ .fav-panel .section-head{align-items:flex-start;flex-wrap:wrap}
+ .fav-panel .section-head .row{width:100%}
+ .fav-panel .section-head .row .btn{flex:1;min-height:44px}
+ .favTab{min-height:44px}
+ .favSize{flex-wrap:wrap}
+ .favSize button{min-height:44px;padding:0 12px}
+ .cards{grid-template-columns:1fr;gap:12px}
+ .card{padding:14px;gap:10px}
+ .card-head .ico{width:48px;height:48px}
+ .card .btn{min-height:50px}
+ .servicos-grid{grid-template-columns:1fr}
+ .pedido-form .cols{grid-template-columns:1fr}
+ .quick-nav{display:none}
+ .bottom-nav{position:fixed;left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom));z-index:50;display:grid;grid-template-columns:repeat(4,1fr);gap:4px;padding:6px;border:1px solid rgba(92,64,51,.18);border-radius:18px;background:rgba(255,255,255,.94);box-shadow:0 12px 34px rgba(31,41,55,.24);backdrop-filter:blur(12px)}
+ .bottom-nav a{display:grid;place-items:center;min-height:48px;border-radius:13px;color:var(--brand);font-size:12px;font-weight:800;text-decoration:none;text-align:center}
+ .bottom-nav a:active{background:var(--brand-soft)}
+ dialog{width:calc(100vw - 24px);max-height:calc(100dvh - 24px)}
+}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+html{scroll-behavior:smooth}
+section[id],form[id]{scroll-margin-top:14px}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#favSection">Ir para os favoritos</a>
+<div class="wrap">
+<header class="panel top">
+<div class="top-row">
+<div class="brand">
+          <button type="button" class="nn-gato" id="nn-gato" aria-label="Gatinho na casinha, mascote do Portal Favoritos. Toque para ele reagir.">
+            <svg viewBox="0 0 124 110" aria-hidden="true" focusable="false">
+              <g class="g-borboleta"><ellipse cx="100" cy="26" rx="6" ry="4" fill="#f57c00" transform="rotate(-30 100 26)"/><ellipse cx="110" cy="26" rx="6" ry="4" fill="#7e22ce" transform="rotate(30 110 26)"/><rect x="104" y="22" width="2.4" height="10" rx="1.2" fill="#263238"/></g>
+              <text class="g-zzz" x="92" y="40">z z</text>
+              <path class="g-coracao" d="M94 48c-2-4-9-4-9 1 0 4 5 6 9 9 4-3 9-5 9-9 0-5-7-5-9-1Z" fill="#e11d48"/>
+              <!-- casinha -->
+              <rect x="86" y="18" width="11" height="22" rx="2" fill="#8d6e63"/>
+              <path d="M8 52 52 14l44 38Z" fill="#b45309"/>
+              <path d="M14 52 52 20l38 32Z" fill="#d97706"/>
+              <rect x="20" y="50" width="64" height="54" rx="5" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+              <circle cx="32" cy="64" r="7" fill="#bae6fd" stroke="#d97706" stroke-width="2"/>
+              <path d="M32 57v14M25 64h14" stroke="#d97706" stroke-width="1.6"/>
+              <path d="M42 104V74a14 14 0 0 1 28 0v30Z" fill="#263238"/>
+              <ellipse cx="52" cy="106" rx="46" ry="4" fill="#15803d" opacity=".35"/>
+              <!-- gatinho inteiro -->
+              <g class="g-inteiro">
+                <path class="g-rabo" d="M79 99q20-2 17-22" stroke="#37474f" stroke-width="7" fill="none" stroke-linecap="round"/>
+                <g class="g-corpo">
+                  <ellipse cx="62" cy="94" rx="21" ry="14" fill="#455a64"/>
+                  <ellipse cx="62" cy="97" rx="12" ry="8" fill="#eceff1" opacity=".6"/>
+                  <ellipse class="g-pata-frente" cx="48" cy="105" rx="8" ry="4.5" fill="#37474f"/>
+                  <ellipse cx="74" cy="105" rx="8" ry="4.5" fill="#37474f"/>
+                </g>
+                <path class="g-orelha g-orelha-e" d="M48 62 43 42l17 9Z" fill="#37474f"/>
+                <path class="g-orelha g-orelha-d" d="M76 62l5-20-17 9Z" fill="#37474f"/>
+                <path d="M49 58l-2-11 9 5Z" fill="#f8bbd0"/>
+                <path d="M75 58l2-11-9 5Z" fill="#f8bbd0"/>
+                <circle cx="62" cy="70" r="19" fill="#455a64"/>
+                <ellipse cx="62" cy="76" rx="12" ry="9" fill="#eceff1" opacity=".55"/>
+                <ellipse cx="54" cy="68" rx="6.4" ry="7" fill="#a3e635"/>
+                <ellipse cx="70" cy="68" rx="6.4" ry="7" fill="#a3e635"/>
+                <g class="g-pupila" id="nn-gato-pupilas">
+                  <ellipse cx="54" cy="68" rx="2" ry="5.2" fill="#111827"/>
+                  <ellipse cx="70" cy="68" rx="2" ry="5.2" fill="#111827"/>
+                  <circle cx="52.4" cy="65.4" r="1.3" fill="#fff"/>
+                  <circle cx="68.4" cy="65.4" r="1.3" fill="#fff"/>
+                </g>
+                <path class="g-palpebra" d="M47 61h14v14q-7 3-14 0Z" fill="#455a64"/>
+                <path class="g-palpebra" d="M63 61h14v14q-7 3-14 0Z" fill="#455a64"/>
+                <path d="M59 76h6l-3 3.6Z" fill="#ec407a"/>
+                <path d="M62 79.6q-1.6 3-5.4 2.2M62 79.6q1.6 3 5.4 2.2" stroke="#263238" stroke-width="1.7" fill="none" stroke-linecap="round"/>
+                <ellipse class="g-boca-aberta" cx="62" cy="82" rx="3.6" ry="3.2" fill="#7f1d1d"/>
+                <path class="g-lingua" d="M59 82h6v6q-3 2.4-6 0Z" fill="#f48fb1"/>
+                <path d="M40 74l11 2M41 80l10-1M84 74l-11 2M83 80l-10-1" stroke="#cfd8dc" stroke-width="1.5" stroke-linecap="round"/>
+                <g class="g-patinha"><ellipse cx="82" cy="98" rx="7.5" ry="5.5" fill="#455a64"/><path d="M78 95v4M82 94v5M86 95v4" stroke="#263238" stroke-width="1.4" stroke-linecap="round"/></g>
+              </g>
+              <!-- bichinhos visitantes -->
+              <g class="g-bichinho g-passarinho">
+                <ellipse cx="98" cy="18" rx="8" ry="6" fill="#38bdf8"/>
+                <circle cx="104" cy="13" r="4.6" fill="#7dd3fc"/>
+                <path d="M108 13l6 1.6-6 2.4Z" fill="#f59e0b"/>
+                <circle cx="105" cy="12" r="1.1" fill="#111827"/>
+                <path d="M93 16q-7-4-10 1 6 3 10 1Z" fill="#0284c7"/>
+                <path d="M96 24v4M101 24v4" stroke="#b45309" stroke-width="1.4" stroke-linecap="round"/>
+                <text class="g-nota" x="110" y="8">♪</text>
+              </g>
+              <g class="g-bichinho g-abelhinha">
+                <ellipse class="g-asa" cx="13" cy="24" rx="5" ry="3" fill="#e0f2fe" opacity=".9"/>
+                <ellipse class="g-asa" cx="20" cy="24" rx="5" ry="3" fill="#e0f2fe" opacity=".9"/>
+                <ellipse cx="16" cy="31" rx="7" ry="5.4" fill="#facc15"/>
+                <path d="M13 26.5v9M18 26v10" stroke="#263238" stroke-width="2.6"/>
+                <circle cx="22" cy="29" r="1.1" fill="#111827"/>
+              </g>
+              <g class="g-bichinho g-joaninha">
+                <path d="M20 96q2-8 7-10" stroke="#15803d" stroke-width="2" fill="none" stroke-linecap="round"/>
+                <circle cx="27" cy="90" r="6" fill="#dc2626"/>
+                <path d="M27 84v12" stroke="#111827" stroke-width="1.6"/>
+                <circle cx="24" cy="88" r="1.3" fill="#111827"/><circle cx="30" cy="92" r="1.3" fill="#111827"/><circle cx="30" cy="87" r="1.1" fill="#111827"/>
+                <circle cx="27" cy="83" r="2.6" fill="#111827"/>
+              </g>
+              <g class="g-bichinho g-ratinho">
+                <path d="M4 101q-4 3-2 6" stroke="#f9a8d4" stroke-width="2" fill="none" stroke-linecap="round"/>
+                <ellipse cx="13" cy="99" rx="9" ry="6" fill="#9ca3af"/>
+                <circle cx="8" cy="93" r="3.6" fill="#9ca3af"/><circle cx="8" cy="93" r="1.8" fill="#fbcfe8"/>
+                <circle cx="20" cy="97" r="1.3" fill="#111827"/>
+                <circle cx="22.5" cy="100" r="1.4" fill="#ec407a"/>
+                <path d="M20 102l6 1M20 100l6-1" stroke="#e5e7eb" stroke-width="1"/>
+              </g>
+              <g class="g-bichinho g-peixinho">
+                <path d="M92 99h24l-3.5 9a5 5 0 0 1-4.6 3h-7.8a5 5 0 0 1-4.6-3Z" fill="#bae6fd" opacity=".75" stroke="#38bdf8"/>
+                <ellipse cx="104" cy="99" rx="12" ry="2.4" fill="#7dd3fc"/>
+                <g class="g-peixe-pula">
+                  <path d="M98 97q6-6 12 0-6 5-12 0Z" fill="#fb923c"/>
+                  <path d="M98 97l-5-4v8Z" fill="#ea580c"/>
+                  <circle cx="107" cy="96" r="1.1" fill="#111827"/>
+                </g>
+                <circle class="g-gotinha" cx="98" cy="94" r="1.6" fill="#38bdf8"/>
+                <circle class="g-gotinha" cx="111" cy="93" r="1.3" fill="#38bdf8"/>
+              </g>
+            </svg>
+            <span class="nn-gato-balao" id="nn-gato-balao" aria-live="polite"></span>
+          </button>
+          <div class="hero-intro-texto">
+            <p class="kicker">Sua página inicial, simples e rápida</p>
+<div class="brand-text"><h1 id="siteTitle">Portal Favoritos</h1><p class="sub">Busca, favoritos e projetos em um só lugar</p></div>
+          </div>
+        </div>
+<div class="top-tools"><button class="top-tools-btn" id="topToolsBtn" type="button" aria-label="Mostrar botões de opções e configurações" aria-expanded="false" aria-controls="topToolsPanel" title="Opções">⋮</button></div>
+</div>
+<div class="top-tools-panel" id="topToolsPanel" hidden><button class="icon-btn" id="toggleMenu" type="button" aria-label="Mostrar ou esconder opções" aria-expanded="false" aria-controls="topActions" title="Opções"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><button class="icon-btn" id="topInstall" type="button" aria-label="Instalar aplicativo" title="Instalar aplicativo" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg></button><button class="icon-btn" id="openSettings" type="button" aria-label="Configurações"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1Z"/></svg></button></div>
+<div class="actions-wrap" id="topActions"><div class="actions-inner"><div class="actions">
+<button class="pill main" id="openHelp" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9.1 9a3 3 0 0 1 5.8 1c0 2-3 2.5-3 4"/><path d="M12 17.5h.01"/></svg>Como funciona</button>
+<a class="pill" href="https://chat.whatsapp.com/DR6neHKT1fWGXwQNA3djJ0?s=cl&amp;p=a&amp;mlu=4&amp;iam=2" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 3.5A11 11 0 0 0 3.2 17.2L2 22l4.9-1.2A11 11 0 0 0 20.5 3.5Z"/><path d="M9 8.2c0 3.6 3 6.6 6.6 6.6l1.4-1.6-2.3-1.2-1 .9a4.2 4.2 0 0 1-2.4-2.4l.9-1L10.5 7.3Z"/></svg>Grupo no WhatsApp</a>
+<button class="pill main" id="shareBtn" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg>Compartilhar</button>
+<button class="pill admin" id="openAdmin" type="button">🔐 Administrador</button>
+<a class="pill" href="mailto:morchemarques@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>E-mail</a>
+</div></div></div>
+</header>
+<nav class="quick-nav" aria-label="Acesso rápido">
+<a href="#searchForm">Buscar</a><a href="#favSection">★ Favoritos</a><a href="#showcase">Projetos</a><a href="#pedido">Pedir serviço</a>
+</nav>
+
+<section class="panel featured" id="featured" hidden>
+<div class="section-head"><h2>Acesso principal</h2></div>
+<div id="featuredBox"></div>
+</section>
+
+<form class="panel search" id="searchForm" role="search">
+<select id="searchEngine" aria-label="Motor de busca"></select>
+<input id="searchQuery" type="search" placeholder="Pesquisar..." autocomplete="off" aria-label="Pesquisar">
+<button class="btn" type="submit">Buscar</button>
+</form>
+
+<section class="panel fav-panel" id="favSection">
+<div class="section-head">
+<div class="fav-title"><span class="star" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.8 2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8Z"/></svg></span><h2>Favoritos</h2></div>
+<div class="row"><button class="btn light small" id="openSync" type="button">Sincronizar</button><button class="btn light small" id="toggleEdit" type="button">Editar</button></div>
+</div>
+<div class="favTabs" id="favTabs" role="tablist"></div>
+<div class="favSize" id="favSize" role="group" aria-label="Tamanho dos favoritos"><span>Tamanho</span><button type="button" data-tam="p">Pequeno</button><button type="button" data-tam="m">Médio</button><button type="button" data-tam="g">Grande</button><button type="button" id="backupFavBtn" title="Baixar uma cópia dos favoritos">Exportar backup</button></div>
+<div class="grid" id="favGrid"></div>
+<p class="empty" id="favEmpty" hidden>Nenhum favorito nesta guia. Toque em Adicionar para criar o primeiro.</p>
+</section>
+
+<section class="panel" id="showcase">
+<div class="section-head"><h2>Nossos Projetos</h2></div>
+<div class="cards" id="cards"></div>
+<p class="empty" id="cardsEmpty" hidden></p>
+</section>
+
+<section class="panel" id="pedido" aria-labelledby="pedidoTitulo">
+<div class="section-head"><h2 id="pedidoTitulo">Serviços e pedidos</h2></div>
+<p class="hint" style="margin-bottom:14px">Escolha o que precisa, monte a mensagem e envie quando estiver pronto. Nada fica guardado nesta página e nenhum pedido é enviado sozinho.</p>
+<div class="servicos-grid">
+<div class="servico"><strong>Google + WhatsApp</strong><p>Comércio mais fácil de encontrar, com horário, fotos e botão de conversa.</p></div>
+<div class="servico"><strong>Catálogo com link</strong><p>Produtos e serviços numa página leve para compartilhar e abrir pelo celular.</p></div>
+<div class="servico"><strong>Página e organização</strong><p>Página simples, planilha, posts ou ajuda para organizar o atendimento.</p></div>
+</div>
+<form class="pedido-form" id="pedidoForm">
+<div class="cols">
+<div class="field"><label for="pedNome">Seu nome (opcional)</label><input id="pedNome" type="text" autocomplete="name" maxlength="60" placeholder="Como posso te chamar?"></div>
+<div class="field"><label for="pedTipo">O que você precisa?</label><select id="pedTipo">
+<option>Aparecer no Google e WhatsApp</option><option>Catálogo de produtos/serviços</option><option>Página simples</option><option>Planilha ou organização</option><option>Posts e vídeos</option><option>Outro pedido</option>
+</select></div>
+</div>
+<div class="field"><label for="pedMsg">Conte rapidinho</label><textarea id="pedMsg" maxlength="600" placeholder="Ex.: tenho uma lanchonete e quero mostrar o cardápio no WhatsApp."></textarea></div>
+<div class="cols">
+<div class="field"><label for="pedQuando">Melhor dia/horário para conversar (opcional)</label><input id="pedQuando" type="text" maxlength="60" placeholder="Ex.: amanhã depois das 18h"></div>
+<div class="field"><label for="pedContato">Como prefere a resposta? (opcional)</label><input id="pedContato" type="text" maxlength="80" placeholder="Ex.: pelo e-mail ou WhatsApp"></div>
+</div>
+<p class="hint">Não coloque senha, código, documento ou dados de pagamento. Horário informado é só preferência; a conversa só fica combinada depois da confirmação.</p>
+<p class="status" id="pedStatus" role="status" aria-live="polite"></p>
+<div class="row">
+<button class="btn" type="button" id="pedCopiar">Copiar mensagem</button>
+<button class="btn light" type="button" id="pedEmail">Enviar por e-mail</button>
+<button class="btn light" type="button" id="pedCompartilhar">Compartilhar portal</button>
+</div>
+</form>
+</section>
+
+<!-- ===== Apoie nossos projetos (doação, aprovado Alexandre 2026-12-26) ===== -->
+<section class="panel" id="apoie-projetos" aria-labelledby="apoieTitulo" style="margin-top:18px">
+<style>
+#apoie-projetos .apoie-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}
+@media (max-width:640px){#apoie-projetos .apoie-grid{grid-template-columns:1fr}}
+body.modo-painel #apoie-projetos,body.modo-login #apoie-projetos{display:none!important}
+</style>
+<div class="section-head"><h2 id="apoieTitulo">💚 Apoie nossos projetos</h2></div>
+<p style="margin:8px 0 0;line-height:1.5">Se você gosta do nosso trabalho, pode ajudar com uma contribuição voluntária. Escolha cinco ou dez reais nos botões, ou use o Pix de valor livre e digite quanto quiser. Obrigado pelo apoio!</p>
+<div class="apoie-grid">
+<a href="https://app.abacatepay.com/pay/bill_TtYL1eLjxNqmMwdN40tUma6k" target="_blank" rel="noopener" style="display:flex;align-items:center;justify-content:center;min-height:52px;padding:12px 14px;border-radius:14px;background:#15803d;color:#fff;font-weight:800;text-decoration:none;text-align:center;font-size:16px;line-height:1.25">Doar R$ 5,00<br><small style="font-weight:600">pelo AbacatePay (Pix)</small></a>
+<a href="https://app.abacatepay.com/pay/bill_DEkUuJLSgdMkkrMsW23R4cZ4" target="_blank" rel="noopener" style="display:flex;align-items:center;justify-content:center;min-height:52px;padding:12px 14px;border-radius:14px;background:#15803d;color:#fff;font-weight:800;text-decoration:none;text-align:center;font-size:16px;line-height:1.25">Doar R$ 10,00<br><small style="font-weight:600">pelo AbacatePay (Pix)</small></a>
+<a href="https://checkout.infinitepay.io/alexandre-morche?lenc=G7AAIGTq5j3ZgzTWeURz_X_bCySBOYQ7T7ynBxqgR622oC0IAsoksDDx7HDQjZUns1jGxXy9uVtWhk8lTvPHRJqhIUpiWeqSgOOl9xpOjao6EouKUGK4VoebbT0uxUCHNl_wLxSfj5Ex8iwYozRFaWgdZeoUzOhfnqEh-J1paYmn9XbqBYieBMoz.v1.29e5a84dac51542a" target="_blank" rel="noopener" style="display:flex;align-items:center;justify-content:center;min-height:52px;padding:12px 14px;border-radius:14px;background:#15803d;color:#fff;font-weight:800;text-decoration:none;text-align:center;font-size:16px;line-height:1.25;background:#6d28d9">Doar R$ 5,00<br><small style="font-weight:600">pelo InfinitePay (Pix ou cartão)</small></a>
+<a href="https://checkout.infinitepay.io/alexandre-morche?lenc=G7EAIGTqZoPkQZpgEc31_20vkATmEu08sJ4eaIAeVW1BWxAElElg4YV_P-jGiskslnF5vlFfo8jLqxwl2WNAVVch40hmrASCqJ3YcKhU9iM2mRDGumO2vNVUw1WcbNn2S_8zxufjJARdE0QwSWCSWkdpTQaE9B-urkLwnmmrsat2etpJiKIkzFI.v1.0fc5a71d4092cfd6" target="_blank" rel="noopener" style="display:flex;align-items:center;justify-content:center;min-height:52px;padding:12px 14px;border-radius:14px;background:#15803d;color:#fff;font-weight:800;text-decoration:none;text-align:center;font-size:16px;line-height:1.25;background:#6d28d9">Doar R$ 10,00<br><small style="font-weight:600">pelo InfinitePay (Pix ou cartão)</small></a>
+</div>
+<div style="margin-top:16px;padding:14px;border:2px dashed #15803d;border-radius:14px">
+<strong style="font-size:17px">Pix de valor livre</strong>
+<p style="margin:8px 0;line-height:1.5">Prefere outro valor? Copie a chave Pix aleatória abaixo, cole no aplicativo do seu banco e digite o valor que quiser doar. Você confirma no seu banco.</p>
+<code id="apoiePixChave" style="display:block;padding:12px;border-radius:10px;background:rgba(127,127,127,.14);font-size:15px;line-height:1.4;word-break:break-all;user-select:all">704826f9-8bbb-476b-a6ba-bae0e437cd06</code>
+<button type="button" id="apoiePixCopiar" style="display:flex;align-items:center;justify-content:center;width:100%;min-height:52px;margin-top:12px;padding:12px 14px;border:0;border-radius:14px;background:#0f766e;color:#fff;font-weight:800;font-size:16px;cursor:pointer">Copiar chave Pix</button>
+<p id="apoiePixStatus" role="status" aria-live="polite" style="margin:8px 0 0;font-size:13px;min-height:18px"></p>
+</div>
+<script>
+(function(){
+var b=document.getElementById('apoiePixCopiar'),s=document.getElementById('apoiePixStatus'),chave='704826f9-8bbb-476b-a6ba-bae0e437cd06';
+if(!b)return;
+b.addEventListener('click',async function(){
+ try{await navigator.clipboard.writeText(chave);s.textContent='Chave Pix copiada. Agora cole no aplicativo do seu banco e digite o valor.';}
+ catch(e){var t=document.createElement('textarea');t.value=chave;t.style.position='fixed';t.style.opacity='0';document.body.appendChild(t);t.select();try{document.execCommand('copy');s.textContent='Chave Pix copiada. Agora cole no aplicativo do seu banco e digite o valor.';}catch(_ ){s.textContent='Não consegui copiar automaticamente. Toque e segure na chave acima para copiar.';}t.remove();}
+});
+})();
+</script>
+<p style="margin:12px 0 0;font-size:13px;opacity:.75">Contribuição voluntária, sem assinatura e sem cobrança automática.</p>
+</section>
+
+<footer class="panel foot">
+<div class="foot-links">
+<button class="foot-link" id="openTerms" type="button">Termos de Uso</button>
+<button class="foot-link" id="openPrivacy" type="button">Política de Privacidade</button>
+<button class="foot-link" id="openAdminFoot" type="button">Administrador</button>
+</div>
+<small id="visitLine" hidden>Total de acessos: <strong id="visitCount"></strong></small>
+<small>Portal Favoritos</small>
+</footer>
+</div>
+
+<dialog id="favDialog">
+<form class="dlg" id="favForm" method="dialog">
+<h2 id="favTitle">Novo favorito</h2>
+<div class="field"><label for="favName">Nome</label><input id="favName" type="text" maxlength="40" autocomplete="off" required></div>
+<div class="field"><label for="favGuia">Guia</label><select id="favGuia"></select></div>
+<div class="field"><label for="favUrl">Link</label><input id="favUrl" type="text" inputmode="url" autocomplete="off" placeholder="exemplo.com.br" required></div>
+<div class="field"><label for="favImage">Imagem (opcional)</label><input id="favImage" type="text" inputmode="url" autocomplete="off" placeholder="Link de uma imagem"><input id="favFile" type="file" accept="image/*"><p class="hint">Sem imagem, o ícone do próprio site é usado.</p></div>
+<div class="preview"><div id="favPreview"></div><p class="hint" id="favPreviewHint">Pré-visualização</p></div>
+<p class="status" id="favStatus" role="status"></p>
+<div class="row">
+<button class="btn" type="submit" id="favSave">Salvar</button>
+<button class="btn light" type="button" id="favCancel">Cancelar</button>
+<button class="btn danger" type="button" id="favDelete" hidden>Excluir</button>
+</div>
+</form>
+</dialog>
+
+<dialog id="helpDialog">
+<div class="dlg help">
+<h2>Como funciona o Portal Favoritos</h2>
+<p>O Portal Favoritos é a sua página inicial pessoal: uma busca, os seus sites favoritos e uma vitrine de projetos, tudo em um só lugar.</p>
+<h3>Instalar no aparelho</h3>
+<p>No menu do navegador, escolha Instalar e criar atalho. O portal passa a abrir como um aplicativo, com ícone na tela inicial. Quando sair uma versão nova, ele se atualiza sozinho e mantém tudo o que você salvou.</p>
+<h3>Busca</h3>
+<p>Escolha o motor de busca (Google, Bing, DuckDuckGo, Brave, Yahoo ou Ecosia), digite o que procura e toque em Buscar. O motor escolhido fica salvo.</p>
+<h3>Favoritos</h3>
+<ul>
+<li>Toque em Adicionar e informe o nome e o link do site.</li>
+<li>A imagem é opcional: você pode colar o link de uma imagem ou escolher uma do aparelho. Sem imagem, o portal usa o ícone do próprio site.</li>
+<li>Toque em Editar para alterar ou excluir um favorito. No modo Editar, use as setas ◀ ▶ abaixo de cada favorito para mudar a ordem.</li>
+</ul>
+<h3>Fundo da página</h3>
+<p>Nas Configurações há quatro fundos prontos e o fundo padrão. Você também pode usar uma imagem sua, colando o link ou escolhendo um arquivo do aparelho.</p>
+<h3>Projetos e acesso principal</h3>
+<p>A vitrine Nossos Projetos mostra os projetos disponíveis, cada um com descrição e botão de acesso. Toque no botão do projeto para abrir.</p>
+<h3>Sincronizar aparelhos</h3>
+<p>No botão Sincronizar, dos Favoritos, você une a lista de favoritos de dois aparelhos sem criar conta. Por código: gere um código de 6 dígitos em um aparelho e digite no outro. Pela rede Wi-Fi: abra a opção nos dois aparelhos que estão na mesma rede e aprove o pedido. Os favoritos dos dois aparelhos são somados, sem apagar nenhum.</p>
+<h3>Backup</h3>
+<p>Os seus dados ficam salvos neste aparelho, no navegador. Se você limpar os dados do navegador ou trocar de aparelho, eles não vêm junto. Por isso, use Exportar nas Configurações para guardar um arquivo de backup e Importar para restaurar.</p>
+<h3>Contato</h3>
+<p>Use os botões do topo para entrar no grupo do WhatsApp ou mandar um e-mail.</p>
+<div class="row"><button class="btn" type="button" id="helpClose">Entendi</button></div>
+</div>
+</dialog>
+
+<dialog id="termsDialog">
+<div class="dlg legal">
+<h2>Termos de Uso</h2>
+<p>Última atualização: outubro de 2026.</p>
+<h3>1. Sobre o portal</h3>
+<p>O Portal Favoritos é uma página gratuita com busca, favoritos pessoais e uma vitrine de projetos. Ao usar o portal, você concorda com estes termos.</p>
+<h3>2. Uso permitido</h3>
+<p>Use o portal de forma pessoal e legal. Não use o portal para praticar atos ilícitos, prejudicar terceiros ou tentar prejudicar o funcionamento do serviço.</p>
+<h3>3. Seus dados e preferências</h3>
+<p>Os favoritos, o motor de busca e o fundo escolhidos ficam salvos no seu aparelho, no navegador. Se você limpar os dados do navegador ou trocar de aparelho, eles podem ser perdidos. Guardar um backup, pela opção Exportar das Configurações, é responsabilidade sua.</p>
+<h3>4. Sincronização entre aparelhos</h3>
+<p>A sincronização une os favoritos de aparelhos que você autorizar. Aprove apenas aparelhos seus, não divulgue o código gerado e feche a janela de sincronização quando terminar. Itens apagados em um aparelho não são apagados automaticamente nos outros.</p>
+<h3>5. Links e serviços de terceiros</h3>
+<p>O portal leva a sites e serviços de terceiros, como buscadores e os projetos da vitrine. Cada um tem seus próprios termos e políticas, e não nos responsabilizamos pelo conteúdo ou pelo funcionamento deles.</p>
+<h3>6. Projetos da vitrine</h3>
+<p>As informações de tempo grátis e de preço mostradas na vitrine são informativas. A contratação, a cobrança e o atendimento acontecem diretamente com cada projeto, conforme as regras dele.</p>
+<h3>7. Disponibilidade</h3>
+<p>O portal é oferecido como está, sem garantia de funcionamento contínuo. Recursos podem ser alterados, suspensos ou removidos a qualquer momento.</p>
+<h3>8. Limitação de responsabilidade</h3>
+<p>Dentro do que a lei permite, o responsável pelo portal não responde por perdas de dados, falhas de serviços de terceiros ou prejuízos decorrentes do uso do portal.</p>
+<h3>9. Alterações</h3>
+<p>Estes termos podem ser atualizados. O uso do portal depois da atualização indica que você concorda com a nova versão.</p>
+<h3>10. Contato</h3>
+<p>Dúvidas: morchemarques@gmail.com. Estes termos seguem a lei brasileira.</p>
+<div class="row"><button class="btn" type="button" id="termsClose">Fechar</button></div>
+</div>
+</dialog>
+
+<dialog id="privacyDialog">
+<div class="dlg legal">
+<h2>Política de Privacidade</h2>
+<p>Última atualização: outubro de 2026. Esta política explica como o Portal Favoritos trata informações, de acordo com a Lei Geral de Proteção de Dados (LGPD).</p>
+<h3>1. Quem é o responsável</h3>
+<p>O responsável pelo Portal Favoritos pode ser contatado em morchemarques@gmail.com.</p>
+<h3>2. Não há cadastro</h3>
+<p>O portal não pede conta, login, senha, nome ou e-mail para ser usado. Não mantemos um banco de dados de usuários.</p>
+<h3>3. O que fica no seu aparelho</h3>
+<p>Os favoritos, o motor de busca, o fundo escolhido e a data da última contagem de acesso ficam salvos no armazenamento do seu navegador. Essas informações não são enviadas para servidores do portal. Você pode apagar tudo limpando os dados do site no navegador.</p>
+<h3>4. Contador de acessos</h3>
+<p>O portal mostra o total de acessos de todos os visitantes. Para isso, usa um serviço externo de contagem (Abacus). O serviço guarda apenas o número total e, como em qualquer acesso à internet, recebe o endereço IP de quem faz a requisição. Contamos no máximo uma vez por dia em cada aparelho.</p>
+<h3>5. Sincronização entre aparelhos</h3>
+<ul>
+<li>Os favoritos viajam diretamente de um aparelho para o outro, com a criptografia padrão da tecnologia WebRTC.</li>
+<li>Um servidor público de conexão (PeerJS) é usado apenas para os aparelhos se encontrarem. Esse servidor, e servidores de apoio à conexão, podem ver endereços IP técnicos.</li>
+<li>No modo Wi-Fi, o portal consulta o serviço api.ipify.org para descobrir o endereço público de internet da rede e usa uma versão embaralhada dele como identificador da conexão.</li>
+<li>Toda sincronização precisa ser aprovada no aparelho que recebe o pedido.</li>
+</ul>
+<h3>6. Ícones e imagens de terceiros</h3>
+<p>Para mostrar o ícone de um favorito, o portal pode consultar o serviço de ícones do Google, informando o endereço do site. Imagens de fundo e de favoritos por link são carregadas dos sites onde estão hospedadas, que podem registrar o acesso.</p>
+<h3>7. Cookies</h3>
+<p>O portal não usa cookies de rastreamento nem publicidade.</p>
+<h3>8. Seus direitos</h3>
+<p>Como os dados ficam no seu aparelho, você os controla: pode editar, exportar ou apagar a qualquer momento. Para outras dúvidas sobre dados pessoais, escreva para morchemarques@gmail.com.</p>
+<h3>9. Alterações</h3>
+<p>Esta política pode ser atualizada. A data da última atualização fica no topo.</p>
+<div class="row"><button class="btn" type="button" id="privacyClose">Fechar</button></div>
+</div>
+</dialog>
+
+<dialog id="syncDialog">
+<div class="dlg">
+<h2>Sincronizar aparelhos</h2>
+<p class="hint">Una os favoritos do celular, do computador e do tablet sem criar conta. Os dois aparelhos precisam estar com o portal aberto ao mesmo tempo.</p>
+<div class="sync-box">
+<h3>Por código</h3>
+<p class="hint">Em um aparelho, gere o código. No outro, digite o mesmo código.</p>
+<button class="btn" type="button" id="syncGen">Gerar código</button>
+<div class="code-show" id="syncCode" hidden></div>
+<input class="code-input" id="syncInput" type="text" inputmode="numeric" maxlength="6" autocomplete="off" placeholder="000000" aria-label="Código de 6 dígitos">
+<button class="btn light" type="button" id="syncJoin">Conectar com o código</button>
+</div>
+<div class="sync-box">
+<h3>Pela rede Wi-Fi</h3>
+<p class="hint">Abra esta opção nos aparelhos que estão na mesma rede Wi-Fi. Eles se encontram sozinhos.</p>
+<button class="btn" type="button" id="syncLan">Procurar na minha rede</button>
+</div>
+<div class="approve" id="syncApprove" hidden>
+<p id="syncApproveText"></p>
+<div class="row"><button class="btn" type="button" id="syncYes">Permitir</button><button class="btn danger" type="button" id="syncNo">Recusar</button></div>
+</div>
+<p class="status" id="syncStatus" role="status"></p>
+<div class="row"><button class="btn light" type="button" id="syncStop">Parar e fechar</button></div>
+</div>
+</dialog>
+
+<dialog id="setDialog">
+<div class="dlg">
+<h2>Configurações</h2>
+<h3>Fundo da página</h3>
+<div class="presets" id="presets"></div>
+<div class="field"><label for="bgUrl">Link de uma imagem</label><input id="bgUrl" type="text" inputmode="url" autocomplete="off" placeholder="https://..."></div>
+<div class="row"><button class="btn" type="button" id="bgApply">Aplicar link</button></div>
+<div class="field"><label for="bgFile">Ou escolha uma imagem do aparelho</label><input id="bgFile" type="file" accept="image/*"></div>
+<div class="row"><button class="btn light" type="button" id="bgReset">Voltar ao fundo padrão</button></div>
+<p class="status" id="bgStatus" role="status"></p>
+<hr>
+<h3>Backup das preferências</h3>
+<p class="hint">Salva favoritos, motor de busca e link do fundo em um arquivo, para levar a outro aparelho.</p>
+<div class="row"><button class="btn light" type="button" id="exportBtn">Exportar</button><button class="btn light" type="button" id="importBtn">Importar</button></div>
+<input id="importFile" type="file" accept="application/json,.json" hidden>
+<p class="status" id="backupStatus" role="status"></p>
+<hr>
+<div class="row"><button class="btn light" type="button" id="installBtn" hidden>Instalar aplicativo</button><button class="btn" type="button" id="setClose">Fechar</button></div>
+</div>
+</dialog>
+
+<script>
+(()=>{
+const $=id=>document.getElementById(id);
+const KEY_GUIAS='guias_nomes',GUIAS_PADRAO=['Principais','Outros 2','Outros 3'];
+const KEY_ENGINE='motor_busca_padrao',KEY_FAVS='user_favorites',KEY_BG='fundo_usuario',KEY_PRESET='fundo_padrao';
+const PRESETS=[
+{id:'padrao',nome:'Padrão',img:'',mini:''},
+{id:'parede',nome:'Parede azul',img:'bg-parede.jpg',mini:'bg-parede-mini.jpg'},
+{id:'noite',nome:'Noite',img:'bg-noite.jpg',mini:'bg-noite-mini.jpg'},
+{id:'entardecer',nome:'Entardecer',img:'bg-entardecer.jpg',mini:'bg-entardecer-mini.jpg'},
+{id:'ondas',nome:'Ondas',img:'bg-ondas.jpg',mini:'bg-ondas-mini.jpg'}
+];
+const ENGINES=[
+{nome:'Google',url:'https://www.google.com/search?q='},
+{nome:'Bing',url:'https://www.bing.com/search?q='},
+{nome:'DuckDuckGo',url:'https://duckduckgo.com/?q='},
+{nome:'Brave',url:'https://search.brave.com/search?q='},
+{nome:'Yahoo',url:'https://search.yahoo.com/search?p='},
+{nome:'Ecosia',url:'https://www.ecosia.org/search?q='}
+];
+const root=document.documentElement;
+
+function lsGet(k){try{return localStorage.getItem(k)}catch(e){return null}}
+function lsSet(k,v){try{localStorage.setItem(k,v);return true}catch(e){return false}}
+function lsDel(k){try{localStorage.removeItem(k)}catch(e){}}
+
+function normalizeUrl(value){
+let v=String(value||'').trim();
+if(!v)return null;
+if(!/^https?:\/\//i.test(v))v='https://'+v;
+try{
+const u=new URL(v);
+if(u.protocol!=='http:'&&u.protocol!=='https:')return null;
+if(!u.hostname.includes('.')&&u.hostname!=='localhost')return null;
+return u.href
+}catch(e){return null}
+}
+function favicon(url){
+try{return 'https://www.google.com/s2/favicons?domain='+new URL(url).hostname+'&sz=64'}catch(e){return ''}
+}
+function letterIcon(name,cls){
+const d=document.createElement('div');
+d.className=cls+' letter';
+d.textContent=(String(name||'?').trim().charAt(0)||'?').toUpperCase();
+return d
+}
+function makeIcon(name,custom,url,cls){
+const sources=[];
+(Array.isArray(custom)?custom:[custom]).forEach(c=>{if(c)sources.push(c)});
+const f=favicon(url);
+if(f)sources.push(f);
+if(!sources.length)return letterIcon(name,cls);
+const img=document.createElement('img');
+img.className=cls;
+img.alt='';
+img.loading='lazy';
+img.referrerPolicy='no-referrer';
+let i=0;
+img.src=sources[0];
+img.addEventListener('error',()=>{
+i+=1;
+if(i<sources.length)img.src=sources[i];
+else img.replaceWith(letterIcon(name,cls))
+});
+return img
+}
+
+function setupEngines(){
+const sel=$('searchEngine');
+ENGINES.forEach(e=>{const o=document.createElement('option');o.value=e.url;o.textContent=e.nome;sel.appendChild(o)});
+const saved=lsGet(KEY_ENGINE);
+if(saved&&ENGINES.some(e=>e.url===saved))sel.value=saved;
+sel.addEventListener('change',()=>lsSet(KEY_ENGINE,sel.value));
+$('searchForm').addEventListener('submit',e=>{
+e.preventDefault();
+const q=$('searchQuery').value.trim();
+if(!q)return;
+const base=lsGet(KEY_ENGINE)||sel.value||ENGINES[0].url;
+window.open(base+encodeURIComponent(q),'_blank','noopener')
+})
+}
+
+let favs=[];
+let guiaAtiva=0;
+let favTam='m';
+try{const v=localStorage.getItem('fav_tamanho');if(v==='p'||v==='g')favTam=v}catch(e){}
+let guiaNomes=GUIAS_PADRAO.slice();
+try{const g=JSON.parse(localStorage.getItem(KEY_GUIAS)||'null');if(Array.isArray(g)&&g.length===3)guiaNomes=g.map((n,i)=>typeof n==='string'&&n.trim()?n.trim().slice(0,16):GUIAS_PADRAO[i])}catch(e){}
+function guiaDe(f){return f.guia===1||f.guia===2?f.guia:0}
+let editing=false;
+let editId=null;
+let pendingImage='';
+
+function loadFavs(){
+let list=[];
+try{list=JSON.parse(lsGet(KEY_FAVS)||'[]')}catch(e){list=[]}
+favs=Array.isArray(list)?list.filter(f=>f&&typeof f.nome==='string'&&(f.tipo==='sep'||typeof f.url==='string')):[]
+}
+function saveFavs(){return lsSet(KEY_FAVS,JSON.stringify(favs))}
+let idSeq=0;
+function newId(){idSeq+=1;return Date.now()*1000+(idSeq%1000)}
+function cleanFavs(list){
+const out=[];
+(Array.isArray(list)?list:[]).slice(0,200).forEach(f=>{
+if(!f||typeof f.nome!=='string')return;
+if(f.tipo==='sep'){out.push({id:newId(),tipo:'sep',nome:f.nome.trim().slice(0,24),guia:f.guia===1||f.guia===2?f.guia:0});return}
+const url=normalizeUrl(f.url);
+if(!url)return;
+let img='';
+if(typeof f.imagem==='string'&&f.imagem){
+if(f.imagem.startsWith('data:image/'))img=f.imagem.length<=60000?f.imagem:'';
+else img=normalizeUrl(f.imagem)||''
+}
+out.push({id:newId(),nome:f.nome.trim().slice(0,40)||url,url,imagem:img,guia:f.guia===1||f.guia===2?f.guia:0})
+});
+return out
+}
+function mergeFavs(list){
+const incoming=cleanFavs(list);
+const byUrl=new Map(favs.map(f=>[f.url,f]));
+let added=0;
+incoming.forEach(f=>{
+if(f.tipo==='sep')return;
+const cur=byUrl.get(f.url);
+if(!cur){if(favs.length<200){favs.push(f);byUrl.set(f.url,f);added+=1}}
+else if(!cur.imagem&&f.imagem)cur.imagem=f.imagem
+});
+saveFavs();
+renderFavs();
+return added
+}
+
+function renderGuias(){
+const box=$('favTabs');
+box.textContent='';
+guiaNomes.forEach((n,i)=>{
+const b=document.createElement('button');
+b.type='button';
+b.className='favTab'+(i===guiaAtiva?' on':'');
+b.setAttribute('role','tab');
+b.setAttribute('aria-selected',i===guiaAtiva?'true':'false');
+b.textContent=n;
+b.addEventListener('click',()=>{
+if(editing&&i===guiaAtiva){
+const novo=window.prompt('Nome da guia',n);
+if(novo!==null&&novo.trim()){guiaNomes[i]=novo.trim().slice(0,16);try{localStorage.setItem(KEY_GUIAS,JSON.stringify(guiaNomes))}catch(e){}}
+}
+guiaAtiva=i;
+renderFavs()
+});
+box.appendChild(b)
+})
+}
+function buildSep(f,idx,vis){
+const d=document.createElement('div');
+d.className='favSep';
+const l1=document.createElement('span');
+l1.className='line';
+d.appendChild(l1);
+if(f.nome){const s=document.createElement('b');s.textContent=f.nome;d.appendChild(s);const l2=document.createElement('span');l2.className='line';d.appendChild(l2)}
+if(editing){
+[['◀',-1,'Mover divisão para antes'],['▶',1,'Mover divisão para depois']].forEach(([txt,dir,label])=>{
+const b=document.createElement('button');
+b.type='button';
+b.className='mv';
+b.textContent=txt;
+b.setAttribute('aria-label',label);
+b.disabled=idx+dir<0||idx+dir>=vis.length;
+b.addEventListener('click',ev=>{
+ev.preventDefault();
+const to=idx+dir;
+if(to<0||to>=vis.length)return;
+const i1=favs.indexOf(vis[idx]),i2=favs.indexOf(vis[to]);
+const tmp=favs[i1];
+favs[i1]=favs[i2];
+favs[i2]=tmp;
+saveFavs();
+renderFavs()
+});
+d.appendChild(b)
+});
+const ren=document.createElement('button');
+ren.type='button';
+ren.className='mv';
+ren.textContent='✎';
+ren.setAttribute('aria-label','Renomear divisão');
+ren.addEventListener('click',()=>{
+const n=window.prompt('Título da divisão (pode ficar vazio)',f.nome||'');
+if(n===null)return;
+f.nome=n.trim().slice(0,24);
+saveFavs();
+renderFavs()
+});
+d.appendChild(ren);
+const del=document.createElement('button');
+del.type='button';
+del.className='mv';
+del.textContent='✕';
+del.setAttribute('aria-label','Remover divisão');
+del.addEventListener('click',()=>{
+favs=favs.filter(x=>x!==f);
+saveFavs();
+renderFavs()
+});
+d.appendChild(del)
+}
+return d
+}
+function renderFavs(){
+const grid=$('favGrid');
+grid.textContent='';
+grid.classList.toggle('editing',editing);
+grid.dataset.tam=favTam;
+document.querySelectorAll('#favSize button[data-tam]').forEach(b=>b.classList.toggle('on',b.dataset.tam===favTam));
+renderGuias();
+const vis=favs.filter(f=>guiaDe(f)===guiaAtiva);
+vis.forEach((f,idx)=>{
+if(f.tipo==='sep'){grid.appendChild(buildSep(f,idx,vis));return}
+const a=document.createElement('a');
+a.className='tile';
+a.href=f.url;
+a.target='_blank';
+a.rel='noopener';
+a.appendChild(makeIcon(f.nome,f.imagem,f.url,'ico'));
+const s=document.createElement('span');
+s.textContent=f.nome;
+a.appendChild(s);
+a.addEventListener('click',ev=>{if(editing){ev.preventDefault();openFav(f.id)}});
+if(editing){
+const row=document.createElement('div');
+row.className='mvrow';
+[['◀',-1,'Mover para antes'],['▶',1,'Mover para depois']].forEach(([txt,dir,label])=>{
+const b=document.createElement('button');
+b.type='button';
+b.className='mv';
+b.textContent=txt;
+b.setAttribute('aria-label',label+': '+f.nome);
+b.disabled=idx+dir<0||idx+dir>=vis.length;
+b.addEventListener('click',ev=>{
+ev.preventDefault();
+ev.stopPropagation();
+const to=idx+dir;
+if(to<0||to>=vis.length)return;
+const i1=favs.indexOf(vis[idx]),i2=favs.indexOf(vis[to]);
+const tmp=favs[i1];
+favs[i1]=favs[i2];
+favs[i2]=tmp;
+saveFavs();
+renderFavs()
+});
+row.appendChild(b)
+});
+a.appendChild(row)
+}
+grid.appendChild(a)
+});
+const add=document.createElement('button');
+add.type='button';
+add.className='tile add';
+add.innerHTML='<div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></div><span>Adicionar</span>';
+add.addEventListener('click',()=>openFav(null));
+grid.appendChild(add);
+if(editing){
+const sp=document.createElement('button');
+sp.type='button';
+sp.className='tile addsep';
+sp.innerHTML='<div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 12h16"/></svg></div><span>Divisão</span>';
+sp.addEventListener('click',()=>{
+const n=window.prompt('Título da divisão (pode ficar vazio)','');
+if(n===null)return;
+favs.push({id:Date.now(),tipo:'sep',nome:n.trim().slice(0,24),guia:guiaAtiva});
+saveFavs();
+renderFavs()
+});
+grid.appendChild(sp)
+}
+$('favEmpty').hidden=vis.length>0;
+$('toggleEdit').hidden=favs.length===0&&!editing;
+$('toggleEdit').textContent=editing?'Concluir':'Editar'
+}
+
+function refreshPreview(){
+const box=$('favPreview');
+const name=$('favName').value||'?';
+const url=normalizeUrl($('favUrl').value)||'';
+const custom=pendingImage||$('favImage').value.trim();
+box.textContent='';
+box.appendChild(makeIcon(name,custom,url,'ico'))
+}
+function openFav(id){
+editId=id;
+pendingImage='';
+const f=id?favs.find(x=>x.id===id):null;
+$('favTitle').textContent=f?'Editar favorito':'Novo favorito';
+$('favName').value=f?f.nome:'';
+$('favUrl').value=f?f.url:'';
+$('favImage').value=f&&f.imagem&&!f.imagem.startsWith('data:')?f.imagem:'';
+if(f&&f.imagem&&f.imagem.startsWith('data:'))pendingImage=f.imagem;
+$('favFile').value='';
+$('favDelete').hidden=!f;
+const sel=$('favGuia');sel.textContent='';guiaNomes.forEach((n,i)=>{const o=document.createElement('option');o.value=i;o.textContent=n;sel.appendChild(o)});sel.value=String(f?guiaDe(f):guiaAtiva);
+$('favStatus').textContent='';
+$('favStatus').className='status';
+refreshPreview();
+$('favDialog').showModal()
+}
+function readImage(file,max,quality){
+return new Promise((resolve,reject)=>{
+const fr=new FileReader();
+fr.onerror=()=>reject(new Error('read'));
+fr.onload=()=>{
+const img=new Image();
+img.onerror=()=>reject(new Error('decode'));
+img.onload=()=>{
+const scale=Math.min(1,max/Math.max(img.width,img.height));
+const w=Math.max(1,Math.round(img.width*scale)),h=Math.max(1,Math.round(img.height*scale));
+const c=document.createElement('canvas');
+c.width=w;c.height=h;
+c.getContext('2d').drawImage(img,0,0,w,h);
+c.toBlob(b=>b?resolve(b):reject(new Error('blob')),'image/jpeg',quality)
+};
+img.src=fr.result
+};
+fr.readAsDataURL(file)
+})
+}
+function blobToDataUrl(blob){
+return new Promise((resolve,reject)=>{const fr=new FileReader();fr.onload=()=>resolve(fr.result);fr.onerror=()=>reject(new Error('read'));fr.readAsDataURL(blob)})
+}
+
+function setupFavDialog(){
+document.querySelectorAll('#favSize button[data-tam]').forEach(b=>b.addEventListener('click',()=>{favTam=b.dataset.tam;try{localStorage.setItem('fav_tamanho',favTam)}catch(e){}renderFavs()}));
+$('toggleEdit').addEventListener('click',()=>{editing=!editing;renderFavs()});
+['favName','favUrl','favImage'].forEach(id=>$(id).addEventListener('input',()=>{if(id==='favImage'&&$('favImage').value.trim())pendingImage='';refreshPreview()}));
+$('favFile').addEventListener('change',async()=>{
+const file=$('favFile').files[0];
+if(!file)return;
+try{
+const blob=await readImage(file,128,.85);
+pendingImage=await blobToDataUrl(blob);
+$('favImage').value='';
+refreshPreview()
+}catch(e){
+$('favStatus').textContent='Não foi possível ler essa imagem.';
+$('favStatus').className='status bad'
+}
+});
+$('favCancel').addEventListener('click',()=>$('favDialog').close());
+$('favDelete').addEventListener('click',()=>{
+if(!editId)return;
+favs=favs.filter(f=>f.id!==editId);
+saveFavs();
+$('favDialog').close();
+renderFavs()
+});
+$('favForm').addEventListener('submit',e=>{
+e.preventDefault();
+const nome=$('favName').value.trim();
+const url=normalizeUrl($('favUrl').value);
+if(!nome||!url){
+$('favStatus').textContent='Informe um nome e um link válido.';
+$('favStatus').className='status bad';
+return
+}
+let imagem=pendingImage;
+if(!imagem){
+const typed=$('favImage').value.trim();
+if(typed){
+const n=normalizeUrl(typed);
+if(!n){$('favStatus').textContent='O link da imagem não é válido.';$('favStatus').className='status bad';return}
+imagem=n
+}
+}
+if(editId){
+const f=favs.find(x=>x.id===editId);
+if(f){f.nome=nome;f.url=url;f.imagem=imagem;f.guia=Number($('favGuia').value)||0}
+}else{
+favs.push({id:Date.now(),nome,url,imagem,guia:Number($('favGuia').value)||0})
+}
+guiaAtiva=Number($('favGuia').value)||0;
+if(!saveFavs()){
+$('favStatus').textContent='Não foi possível salvar. O armazenamento do navegador está cheio ou bloqueado.';
+$('favStatus').className='status bad';
+return
+}
+$('favDialog').close();
+renderFavs()
+})
+}
+
+const DB_NAME='portal-db',DB_STORE='arquivos';
+function openDb(){
+return new Promise((resolve,reject)=>{
+if(!window.indexedDB)return reject(new Error('idb'));
+const r=indexedDB.open(DB_NAME,1);
+r.onupgradeneeded=()=>r.result.createObjectStore(DB_STORE);
+r.onsuccess=()=>resolve(r.result);
+r.onerror=()=>reject(r.error)
+})
+}
+async function dbGet(key){
+const db=await openDb();
+return new Promise((resolve,reject)=>{const t=db.transaction(DB_STORE,'readonly').objectStore(DB_STORE).get(key);t.onsuccess=()=>resolve(t.result);t.onerror=()=>reject(t.error)})
+}
+async function dbPut(key,val){
+const db=await openDb();
+return new Promise((resolve,reject)=>{const t=db.transaction(DB_STORE,'readwrite');t.objectStore(DB_STORE).put(val,key);t.oncomplete=()=>resolve();t.onerror=()=>reject(t.error)})
+}
+async function dbDel(key){
+const db=await openDb();
+return new Promise((resolve,reject)=>{const t=db.transaction(DB_STORE,'readwrite');t.objectStore(DB_STORE).delete(key);t.oncomplete=()=>resolve();t.onerror=()=>reject(t.error)})
+}
+
+let bgObjectUrl=null;
+function cssUrl(u){return 'url("'+String(u).replace(/["\\\n\r]/g,'')+'")'}
+function applyBg(url){
+if(bgObjectUrl&&bgObjectUrl!==url){URL.revokeObjectURL(bgObjectUrl);bgObjectUrl=null}
+root.style.setProperty('--bg-image',url?cssUrl(url):'none')
+}
+let customBg=false;
+function presetById(id){return PRESETS.find(p=>p.id===id)||PRESETS[0]}
+function currentPreset(){
+if(customBg)return '';
+const id=lsGet(KEY_PRESET);
+return PRESETS.some(p=>p.id===id)?id:'padrao'
+}
+function renderPresets(){
+const box=$('presets');
+box.textContent='';
+const active=currentPreset();
+PRESETS.forEach(p=>{
+const b=document.createElement('button');
+b.type='button';
+b.className='preset'+(p.id==='padrao'?' default':'')+(p.id===active?' active':'');
+b.setAttribute('aria-label','Fundo '+p.nome);
+b.setAttribute('aria-pressed',String(p.id===active));
+if(p.mini)b.style.backgroundImage=cssUrl(p.mini);
+b.textContent=p.nome;
+b.addEventListener('click',()=>choosePreset(p.id));
+box.appendChild(b)
+})
+}
+async function choosePreset(id){
+const p=presetById(id);
+try{await dbDel('fundo')}catch(e){}
+lsDel(KEY_BG);
+customBg=false;
+$('bgUrl').value='';
+if(p.id==='padrao')lsDel(KEY_PRESET);else lsSet(KEY_PRESET,p.id);
+applyBg(p.img);
+renderPresets();
+bgSay(p.id==='padrao'?'Fundo padrão restaurado.':'Fundo aplicado.','good')
+}
+async function loadBg(){
+try{
+const blob=await dbGet('fundo');
+if(blob){customBg=true;bgObjectUrl=URL.createObjectURL(blob);applyBg(bgObjectUrl);return}
+}catch(e){}
+const saved=lsGet(KEY_BG);
+if(saved){customBg=true;applyBg(saved);return}
+applyBg(presetById(currentPreset()).img)
+}
+function bgSay(text,cls){$('bgStatus').textContent=text;$('bgStatus').className='status '+(cls||'')}
+function backupSay(text,cls){$('backupStatus').textContent=text;$('backupStatus').className='status '+(cls||'')}
+
+function setupSettings(){
+const dlg=$('setDialog');
+$('openSettings').addEventListener('click',()=>{
+$('bgUrl').value=lsGet(KEY_BG)||'';
+bgSay('');backupSay('');
+renderPresets();
+dlg.showModal()
+});
+$('setClose').addEventListener('click',()=>dlg.close());
+$('openHelp').addEventListener('click',()=>$('helpDialog').showModal());
+$('helpClose').addEventListener('click',()=>$('helpDialog').close());
+$('bgApply').addEventListener('click',async()=>{
+const raw=$('bgUrl').value.trim();
+if(!raw){bgSay('Cole o link de uma imagem.','bad');return}
+const u=normalizeUrl(raw);
+if(!u){bgSay('O link não é válido.','bad');return}
+try{await dbDel('fundo')}catch(e){}
+if(!lsSet(KEY_BG,u)){bgSay('Não foi possível salvar o fundo.','bad');return}
+lsDel(KEY_PRESET);
+customBg=true;
+applyBg(u);
+renderPresets();
+bgSay('Fundo aplicado.','good')
+});
+$('bgFile').addEventListener('change',async()=>{
+const file=$('bgFile').files[0];
+if(!file)return;
+try{
+const blob=await readImage(file,1920,.85);
+await dbPut('fundo',blob);
+lsDel(KEY_BG);
+lsDel(KEY_PRESET);
+customBg=true;
+$('bgUrl').value='';
+if(bgObjectUrl)URL.revokeObjectURL(bgObjectUrl);
+bgObjectUrl=URL.createObjectURL(blob);
+applyBg(bgObjectUrl);
+renderPresets();
+bgSay('Fundo aplicado.','good')
+}catch(e){bgSay('Não foi possível usar essa imagem.','bad')}
+$('bgFile').value=''
+});
+$('bgReset').addEventListener('click',()=>choosePreset('padrao'));
+$('exportBtn').addEventListener('click',()=>{
+const data={versao:2,motor:lsGet(KEY_ENGINE)||'',fundo:lsGet(KEY_BG)||'',preset:currentPreset(),favoritos:favs};
+const blob=new Blob([JSON.stringify(data,null,2)],{type:'application/json'});
+const a=document.createElement('a');
+a.href=URL.createObjectURL(blob);
+a.download='portal-backup.json';
+document.body.appendChild(a);
+a.click();
+a.remove();
+setTimeout(()=>URL.revokeObjectURL(a.href),2000);
+backupSay('Arquivo gerado.','good')
+});
+$('importBtn').addEventListener('click',()=>$('importFile').click());
+$('importFile').addEventListener('change',async()=>{
+const file=$('importFile').files[0];
+$('importFile').value='';
+if(!file)return;
+try{
+const data=JSON.parse(await file.text());
+if(!data||!Array.isArray(data.favoritos))throw new Error('format');
+favs=cleanFavs(data.favoritos);
+saveFavs();
+if(typeof data.motor==='string'&&ENGINES.some(e=>e.url===data.motor)){lsSet(KEY_ENGINE,data.motor);$('searchEngine').value=data.motor}
+if(typeof data.fundo==='string'&&data.fundo){const u=normalizeUrl(data.fundo);if(u){lsSet(KEY_BG,u);lsDel(KEY_PRESET);try{await dbDel('fundo')}catch(e){}customBg=true;applyBg(u)}}
+else if(typeof data.preset==='string'&&PRESETS.some(p=>p.id===data.preset)){await choosePreset(data.preset)}
+renderPresets();
+renderFavs();
+backupSay('Preferências importadas.','good')
+}catch(e){backupSay('Arquivo de backup inválido.','bad')}
+})
+}
+
+let installEvent=null;
+function isStandalone(){
+try{return window.matchMedia('(display-mode: standalone)').matches||window.navigator.standalone===true}catch(e){return false}
+}
+if(!isStandalone())$('topInstall').hidden=false;
+window.addEventListener('beforeinstallprompt',e=>{
+e.preventDefault();
+installEvent=e;
+$('installBtn').hidden=false
+});
+window.addEventListener('appinstalled',()=>{installEvent=null;$('installBtn').hidden=true;$('topInstall').hidden=true});
+$('topInstall').addEventListener('click',async()=>{
+if(installEvent){
+installEvent.prompt();
+try{await installEvent.userChoice}catch(e){}
+installEvent=null;
+$('installBtn').hidden=true;
+return
+}
+const ios=/iphone|ipad|ipod/i.test(navigator.userAgent);
+window.alert(ios?'Para instalar: toque em Compartilhar no Safari e depois em Adicionar à Tela de Início.':'Para instalar: abra o menu do navegador (três pontinhos) e toque em Instalar aplicativo ou Adicionar à tela inicial.')
+});
+$('installBtn').addEventListener('click',async()=>{
+if(!installEvent)return;
+installEvent.prompt();
+try{await installEvent.userChoice}catch(e){}
+installEvent=null;
+$('installBtn').hidden=true
+});
+
+function fmtMoney(v){
+try{return new Intl.NumberFormat('pt-BR',{style:'currency',currency:'BRL'}).format(v)}catch(e){return 'R$ '+v}
+}
+function badge(text,cls){
+const b=document.createElement('span');
+b.className='badge'+(cls?' '+cls:'');
+b.textContent=text;
+return b
+}
+function buildCard(p,link){
+const card=document.createElement('article');
+card.className='card';
+const head=document.createElement('div');
+head.className='card-head';
+const imgUrl=(Array.isArray(p.imagem)?p.imagem:[p.imagem]).map(v=>{v=String(v||'').trim();return /^https?:\/\//i.test(v)?(normalizeUrl(v)||''):v}).filter(Boolean);
+head.appendChild(makeIcon(p.nome,imgUrl,link,'ico'));
+const titles=document.createElement('div');
+const h=document.createElement('h3');
+h.textContent=p.nome;
+titles.appendChild(h);
+const bs=document.createElement('div');
+bs.className='badges';
+if(p.acesso==='gratis')bs.appendChild(badge('Gratuito','ok'));
+else{
+const dias=Number(p.gratisDias)||0;
+if(dias>0)bs.appendChild(badge(dias+(dias===1?' dia grátis':' dias grátis'),'ok'));
+const preco=Number(p.preco);
+if(preco>0)bs.appendChild(badge((dias>0?'Depois ':'')+fmtMoney(preco)+(p.periodo?' por '+p.periodo:'')))
+}
+if(bs.children.length)titles.appendChild(bs);
+head.appendChild(titles);
+card.appendChild(head);
+const d=document.createElement('p');
+d.textContent=p.descricao||'';
+card.appendChild(d);
+const a=document.createElement('a');
+a.className='btn';
+a.href=link;
+a.target='_blank';
+a.rel='noopener';
+a.textContent=p.botao||'Abrir projeto';
+const acts=document.createElement('div');
+acts.className='card-actions';
+acts.appendChild(a);
+const sh=document.createElement('button');
+sh.type='button';
+sh.className='btn light share-card';
+sh.textContent='↗';
+sh.title='Compartilhar '+(p.nome||'projeto');
+sh.setAttribute('aria-label','Compartilhar '+(p.nome||'projeto'));
+sh.addEventListener('click',async()=>{
+const dados={title:p.nome||'Portal Favoritos',text:(p.nome||'Projeto')+' — '+(p.descricao||''),url:link};
+try{if(navigator.share){await navigator.share(dados);return}}catch(e){if(e&&e.name==='AbortError')return}
+try{await navigator.clipboard.writeText(link);sh.textContent='✓';setTimeout(()=>sh.textContent='↗',1600)}catch(e){prompt('Copie o link do projeto:',link)}
+});
+acts.appendChild(sh);
+card.appendChild(acts);
+return card
+}
+function renderCards(list){
+const box=$('cards');
+box.textContent='';
+const feat=$('featuredBox');
+feat.textContent='';
+$('featured').hidden=true;
+const items=(Array.isArray(list)?list:[]).filter(p=>p&&p.nome&&normalizeUrl(p.link));
+const main=items.find(p=>p.destaque===true);
+if(main){
+feat.appendChild(buildCard(main,normalizeUrl(main.link)));
+$('featured').hidden=false
+}
+const rest=items.filter(p=>p!==main);
+$('showcase').hidden=rest.length===0;
+$('cardsEmpty').hidden=rest.length>0;
+if(!rest.length)$('cardsEmpty').textContent='Nenhum projeto cadastrado ainda.';
+rest.forEach(p=>box.appendChild(buildCard(p,normalizeUrl(p.link))))
+}
+const KEY_ICONS='icones_auto',ICON_TTL=3*24*3600*1000;
+function readIconCache(){try{return JSON.parse(localStorage.getItem(KEY_ICONS)||'{}')||{}}catch(e){return{}}}
+function applyIconCache(list){
+if(!Array.isArray(list))return;
+const c=readIconCache();
+list.forEach(p=>{if(p&&p.iconeAuto&&p.link&&c[p.link]&&c[p.link].u)p.imagem=c[p.link].u})
+}
+async function fetchText(url){
+const ctl=new AbortController();
+const to=setTimeout(()=>ctl.abort(),5000);
+try{
+const r=await fetch(url,{signal:ctl.signal});
+if(!r.ok)throw new Error('http');
+return{text:await r.text(),url:r.url||url}
+}finally{clearTimeout(to)}
+}
+function iconSize(el){
+const m=String(el.getAttribute('sizes')||'').match(/(\d+)x(\d+)/);
+return m?Number(m[1]):0
+}
+async function findIcon(link){
+const page=await fetchText(link);
+const doc=new DOMParser().parseFromString(page.text,'text/html');
+const pick=list=>list.sort((a,b)=>iconSize(b)-iconSize(a))[0];
+const touch=pick([...doc.querySelectorAll('link[rel~="apple-touch-icon"][href]')]);
+if(touch)return new URL(touch.getAttribute('href'),page.url).href;
+const icons=[...doc.querySelectorAll('link[rel~="icon"][href]')].filter(el=>!/\.svg(\?|$)/i.test(el.getAttribute('href')));
+const ic=pick(icons);
+const man=doc.querySelector('link[rel="manifest"][href]');
+if(man){
+try{
+const murl=new URL(man.getAttribute('href'),page.url).href;
+const m=JSON.parse((await fetchText(murl)).text);
+const best=(m.icons||[]).filter(i=>i&&i.src).sort((a,b)=>(parseInt(String(b.sizes||'0'),10)||0)-(parseInt(String(a.sizes||'0'),10)||0))[0];
+if(best)return new URL(best.src,murl).href
+}catch(e){}
+}
+if(ic)return new URL(ic.getAttribute('href'),page.url).href;
+const root=new URL('./',page.url).href;
+try{
+const m=JSON.parse((await fetchText(root+'manifest.webmanifest')).text);
+const best=(m.icons||[]).filter(i=>i&&i.src).sort((x,y)=>(parseInt(String(y.sizes||'0'),10)||0)-(parseInt(String(x.sizes||'0'),10)||0))[0];
+if(best)return new URL(best.src,root+'manifest.webmanifest').href
+}catch(e){}
+for(const n of['icon-512.png','icon-192.png']){
+if(await imageLoads(root+n))return root+n
+}
+return''
+}
+function imageLoads(url){
+return new Promise(res=>{
+const im=new Image();
+const to=setTimeout(()=>res(false),4000);
+im.onload=()=>{clearTimeout(to);res(true)};
+im.onerror=()=>{clearTimeout(to);res(false)};
+im.src=url
+})
+}
+async function discoverIcons(list){
+if(!Array.isArray(list))return false;
+const c=readIconCache();
+const now=Date.now();
+let changed=false;
+await Promise.all(list.map(async p=>{
+if(!p||!p.iconeAuto||!p.link)return;
+const cur=c[p.link];
+if(cur&&now-cur.t<ICON_TTL)return;
+try{
+const u=await findIcon(p.link);
+if(u){c[p.link]={u,t:now};if(p.imagem!==u){p.imagem=u;changed=true}}
+}catch(e){}
+}));
+try{localStorage.setItem(KEY_ICONS,JSON.stringify(c))}catch(e){}
+return changed
+}
+window.__pfRenderProjetos=function(lista){applyIconCache(lista);renderCards(lista);discoverIcons(lista).then(changed=>{if(changed)renderCards(lista)})};
+async function loadShowcase(){
+try{
+let data=null;
+try{const rb=await fetch('https://mthlzqymroeepjbqhlyn.supabase.co/rest/v1/configuracoes?chave=eq.portal_projetos&select=valor',{headers:{apikey:'sb_publishable_BOXeUuAbO09R5Dv21bAE2w_loGxam6N',Authorization:'Bearer sb_publishable_BOXeUuAbO09R5Dv21bAE2w_loGxam6N'}});if(rb.ok){const rows=await rb.json();if(rows&&rows[0]&&rows[0].valor){data=typeof rows[0].valor==='string'?JSON.parse(rows[0].valor):rows[0].valor}}}catch(e){}
+if(!data){try{const local=JSON.parse(localStorage.getItem('pf_projetos_admin')||'null');if(local&&Array.isArray(local.projetos))data=local}catch(e){}}
+if(!data){
+const r=await fetch('projetos.json',{cache:'no-store'});
+if(!r.ok)throw new Error('http');
+data=await r.json();}
+window.__pfDadosProjetos=data;
+if(data&&typeof data.titulo==='string'&&data.titulo.trim()){
+$('siteTitle').textContent=data.titulo.trim();
+document.title=data.titulo.trim()
+}
+const lista=data&&data.projetos;
+if(Array.isArray(lista))lista.forEach(p=>{if(p&&!p.imagem&&p.iconeAuto!==false)p.iconeAuto=true});
+applyIconCache(lista);
+renderCards(lista);
+discoverIcons(lista).then(changed=>{if(changed)renderCards(lista)})
+}catch(e){
+$('cardsEmpty').hidden=false;
+$('cardsEmpty').textContent='Não foi possível carregar os projetos agora.'
+}
+}
+
+const PEER_SRC=['https://cdn.jsdelivr.net/npm/peerjs@1.5.5/dist/peerjs.min.js','https://unpkg.com/peerjs@1.5.5/dist/peerjs.min.js'];
+const PEER_PREFIX='portalfav-';
+const SYNC_WAIT_MS=300000;
+const SYNC_CONNECT_MS=20000;
+const IP_SOURCES=['https://api.ipify.org?format=json','https://ipv4.icanhazip.com'];
+let peerLib=null;
+let syncPeer=null;
+let syncConns=[];
+let syncTimer=null;
+let syncAsking=null;
+let syncBusy=false;
+
+function loadPeerLib(){
+if(window.Peer)return Promise.resolve();
+if(peerLib)return peerLib;
+peerLib=new Promise((resolve,reject)=>{
+let i=0;
+const next=()=>{
+if(i>=PEER_SRC.length){peerLib=null;reject(new Error('lib'));return}
+const sc=document.createElement('script');
+sc.src=PEER_SRC[i];
+i+=1;
+sc.onload=()=>{if(window.Peer)resolve();else next()};
+sc.onerror=()=>{sc.remove();next()};
+document.head.appendChild(sc)
+};
+next()
+});
+return peerLib
+}
+function syncSay(text,cls){$('syncStatus').textContent=text;$('syncStatus').className='status '+(cls||'')}
+function deviceLabel(){
+const ua=navigator.userAgent||'';
+if(/iPad|Tablet/i.test(ua))return 'Tablet';
+if(/Android|iPhone|Mobile/i.test(ua))return 'Celular';
+return 'Computador'
+}
+function setSyncBusy(on){
+syncBusy=on;
+['syncGen','syncJoin','syncLan'].forEach(id=>{$(id).disabled=on});
+$('syncInput').disabled=on
+}
+function syncCleanup(){
+if(syncTimer){clearTimeout(syncTimer);syncTimer=null}
+syncConns.forEach(c=>{try{c.close()}catch(e){}});
+syncConns=[];
+if(syncPeer){try{syncPeer.destroy()}catch(e){}syncPeer=null}
+syncAsking=null;
+$('syncApprove').hidden=true;
+$('syncCode').hidden=true;
+setSyncBusy(false)
+}
+function syncStopAll(msg,cls){
+syncCleanup();
+syncSay(msg||'',cls||'')
+}
+function armSyncTimer(){
+if(syncTimer)clearTimeout(syncTimer);
+syncTimer=setTimeout(()=>syncStopAll('Tempo esgotado. Tente de novo.','bad'),SYNC_WAIT_MS)
+}
+function startPeer(id){
+return new Promise((resolve,reject)=>{
+let peer;
+try{peer=id?new window.Peer(id):new window.Peer()}catch(e){reject(e);return}
+let settled=false;
+peer.on('open',()=>{settled=true;resolve(peer)});
+peer.on('error',err=>{
+if(!settled){settled=true;try{peer.destroy()}catch(e){}reject(err)}
+else syncError(err)
+})
+})
+}
+function syncError(err){
+const t=err&&err.type;
+if(t==='peer-unavailable')syncStopAll('Nenhum aparelho encontrado com esse código. Confira o número e tente de novo.','bad');
+else if(t==='network'||t==='server-error'||t==='socket-error'||t==='socket-closed')syncStopAll('Não foi possível falar com o serviço de conexão. Verifique a internet e tente de novo.','bad');
+else if(t==='webrtc')syncStopAll('Não foi possível ligar os dois aparelhos. Tente pelo backup de arquivo, em Configurações.','bad')
+}
+function snapshot(){return {favoritos:favs}}
+function receive(msg){
+if(!msg||!Array.isArray(msg.favoritos))return null;
+return mergeFavs(msg.favoritos)
+}
+function finishOk(added){
+syncSay(added>0?'Sincronizado. '+added+(added===1?' favorito novo.':' favoritos novos.'):'Sincronizado. Os dois aparelhos já tinham os mesmos favoritos.','good')
+}
+function approveNext(conn,label){
+if(syncAsking){try{conn.send({t:'no'})}catch(e){}setTimeout(()=>{try{conn.close()}catch(e){}},300);return}
+syncAsking=conn;
+$('syncApproveText').textContent='O aparelho "'+label+'" quer sincronizar os favoritos com este. Permitir?';
+$('syncApprove').hidden=false
+}
+function hostHandle(conn){
+syncConns.push(conn);
+let ok=false;
+conn.on('data',msg=>{
+if(!msg||typeof msg!=='object')return;
+if(msg.t==='ask'){
+const label=typeof msg.device==='string'?msg.device.replace(/[^\p{L}\p{N} ]/gu,'').slice(0,20)||'Aparelho':'Aparelho';
+approveNext(conn,label)
+}else if(msg.t==='data'&&conn.__ok){
+const added=receive(msg.data);
+if(added===null)syncSay('Dados inválidos recebidos.','bad');else finishOk(added);
+setTimeout(()=>{try{conn.close()}catch(e){}},500)
+}
+});
+conn.on('close',()=>{if(syncAsking===conn){syncAsking=null;$('syncApprove').hidden=true}})
+}
+function hostBegin(peer){
+syncPeer=peer;
+peer.on('connection',hostHandle);
+armSyncTimer()
+}
+function guestBegin(peer,targetId){
+syncPeer=peer;
+const conn=peer.connect(targetId,{reliable:true});
+syncConns.push(conn);
+let opened=false;
+const guard=setTimeout(()=>{if(!opened)syncStopAll('Não foi possível conectar. Confira se o outro aparelho está com a sincronização aberta.','bad')},SYNC_CONNECT_MS);
+conn.on('open',()=>{
+opened=true;
+clearTimeout(guard);
+syncSay('Aguardando aprovação no outro aparelho...');
+conn.send({t:'ask',device:deviceLabel()})
+});
+conn.on('data',msg=>{
+if(!msg||typeof msg!=='object')return;
+if(msg.t==='ok'){conn.send({t:'data',data:snapshot()});syncSay('Sincronizando...')}
+else if(msg.t==='no')syncStopAll('O outro aparelho recusou a sincronização.','bad');
+else if(msg.t==='data'){
+const added=receive(msg.data);
+if(added===null)syncSay('Dados inválidos recebidos.','bad');else finishOk(added);
+setTimeout(()=>{try{conn.close()}catch(e){}},500)
+}
+});
+conn.on('error',()=>syncStopAll('A conexão falhou. Tente de novo.','bad'))
+}
+function randomCode(){
+const a=new Uint32Array(1);
+crypto.getRandomValues(a);
+return String(a[0]%1000000).padStart(6,'0')
+}
+async function syncGenerate(){
+if(syncBusy)return;
+setSyncBusy(true);
+syncSay('Preparando...');
+try{await loadPeerLib()}catch(e){syncStopAll('Não foi possível carregar o serviço de sincronização. Verifique a internet.','bad');return}
+for(let i=0;i<5;i+=1){
+const code=randomCode();
+try{
+const peer=await startPeer(PEER_PREFIX+code);
+hostBegin(peer);
+$('syncCode').textContent=code;
+$('syncCode').hidden=false;
+syncSay('Digite este código no outro aparelho, em "Conectar com o código". Valido por 5 minutos.');
+return
+}catch(err){
+if(!err||err.type!=='unavailable-id'){syncStopAll('Não foi possível gerar o código agora. Tente de novo.','bad');return}
+}
+}
+syncStopAll('Não foi possível gerar o código agora. Tente de novo.','bad')
+}
+async function syncJoinCode(){
+if(syncBusy)return;
+const code=$('syncInput').value.replace(/\D/g,'');
+if(code.length!==6){syncSay('Digite o código de 6 dígitos.','bad');return}
+setSyncBusy(true);
+syncSay('Conectando...');
+try{await loadPeerLib()}catch(e){syncStopAll('Não foi possível carregar o serviço de sincronização. Verifique a internet.','bad');return}
+try{
+const peer=await startPeer();
+guestBegin(peer,PEER_PREFIX+code)
+}catch(err){syncStopAll('Não foi possível falar com o serviço de conexão. Verifique a internet.','bad')}
+}
+async function publicIp(){
+for(const url of IP_SOURCES){
+try{
+const r=await fetch(url,{cache:'no-store'});
+if(!r.ok)continue;
+const text=(await r.text()).trim();
+let ip=text;
+try{const j=JSON.parse(text);if(j&&j.ip)ip=String(j.ip)}catch(e){}
+if(/^[0-9a-fA-F:.]{3,45}$/.test(ip))return ip
+}catch(e){}
+}
+return ''
+}
+async function lanRoom(){
+const ip=await publicIp();
+if(!ip)return '';
+const buf=await crypto.subtle.digest('SHA-256',new TextEncoder().encode('portalfav|'+ip));
+const hex=Array.from(new Uint8Array(buf)).map(b=>b.toString(16).padStart(2,'0')).join('');
+return PEER_PREFIX+'lan-'+hex.slice(0,24)
+}
+async function syncLan(retry){
+if(syncBusy&&!retry)return;
+setSyncBusy(true);
+syncSay('Procurando aparelhos na rede...');
+try{await loadPeerLib()}catch(e){syncStopAll('Não foi possível carregar o serviço de sincronização. Verifique a internet.','bad');return}
+let room='';
+try{room=await lanRoom()}catch(e){room=''}
+if(!room){syncStopAll('Não foi possível identificar a sua rede. Use a sincronização por código.','bad');return}
+try{
+const host=await startPeer(room);
+hostBegin(host);
+syncSay('Aguardando outro aparelho nesta rede. Abra "Procurar na minha rede" no outro aparelho.')
+}catch(err){
+if(!err||err.type!=='unavailable-id'){syncStopAll('Não foi possível falar com o serviço de conexão. Verifique a internet.','bad');return}
+try{
+const guest=await startPeer();
+syncPeer=guest;
+const conn=guest.connect(room,{reliable:true});
+syncConns.push(conn);
+let opened=false;
+const guard=setTimeout(()=>{
+if(opened)return;
+if(!retry){syncCleanup();syncLan(true)}else syncStopAll('Nenhum aparelho respondeu nesta rede.','bad')
+},SYNC_CONNECT_MS);
+guest.on('error',e=>{
+if(e&&e.type==='peer-unavailable'){clearTimeout(guard);if(!retry){syncCleanup();syncLan(true)}else syncStopAll('Nenhum aparelho respondeu nesta rede.','bad')}
+else syncError(e)
+});
+conn.on('open',()=>{
+opened=true;
+clearTimeout(guard);
+syncSay('Aguardando aprovação no outro aparelho...');
+conn.send({t:'ask',device:deviceLabel()})
+});
+conn.on('data',msg=>{
+if(!msg||typeof msg!=='object')return;
+if(msg.t==='ok'){conn.send({t:'data',data:snapshot()});syncSay('Sincronizando...')}
+else if(msg.t==='no')syncStopAll('O outro aparelho recusou a sincronização.','bad');
+else if(msg.t==='data'){
+const added=receive(msg.data);
+if(added===null)syncSay('Dados inválidos recebidos.','bad');else finishOk(added);
+setTimeout(()=>{try{conn.close()}catch(e){}},500)
+}
+})
+}catch(e2){syncStopAll('Não foi possível falar com o serviço de conexão. Verifique a internet.','bad')}
+}
+}
+function setupSync(){
+$('openSync').addEventListener('click',()=>{syncSay('');$('syncInput').value='';$('syncDialog').showModal()});
+$('syncGen').addEventListener('click',syncGenerate);
+$('syncJoin').addEventListener('click',syncJoinCode);
+$('syncLan').addEventListener('click',()=>syncLan(false));
+$('syncInput').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();syncJoinCode()}});
+$('syncYes').addEventListener('click',()=>{
+const conn=syncAsking;
+if(!conn)return;
+conn.__ok=true;
+syncAsking=null;
+$('syncApprove').hidden=true;
+syncSay('Sincronizando...');
+try{conn.send({t:'ok'});conn.send({t:'data',data:snapshot()})}catch(e){syncStopAll('A conexão falhou. Tente de novo.','bad')}
+});
+$('syncNo').addEventListener('click',()=>{
+const conn=syncAsking;
+if(!conn)return;
+syncAsking=null;
+$('syncApprove').hidden=true;
+try{conn.send({t:'no'})}catch(e){}
+setTimeout(()=>{try{conn.close()}catch(e){}},300);
+syncSay('Você recusou o pedido.')
+});
+$('syncStop').addEventListener('click',()=>{syncStopAll('');$('syncDialog').close()});
+$('syncDialog').addEventListener('close',()=>syncCleanup())
+}
+
+const COUNTER_BASE='https://abacus.jasoncameron.dev';
+const COUNTER_NS='morchemarques-portal-favoritos';
+const COUNTER_KEY='visitas';
+async function loadCounter(){
+const url=COUNTER_BASE+'/hit/'+COUNTER_NS+'/'+COUNTER_KEY;
+try{
+const r=await fetch(url,{cache:'no-store'});
+if(!r.ok)throw new Error('http');
+const j=await r.json();
+const v=Number(j&&j.value);
+if(!Number.isFinite(v))throw new Error('value');
+$('visitCount').textContent=v.toLocaleString('pt-BR');
+$('visitLine').hidden=false
+}catch(e){$('visitLine').hidden=true}
+}
+
+
+
+function requestPersistentStorage(){
+try{
+if(navigator.storage&&navigator.storage.persist)navigator.storage.persisted().then(ok=>{if(!ok)return navigator.storage.persist()}).catch(()=>{})
+}catch(e){}
+}
+function setupTopMenu(){
+const top=document.querySelector('header.top'),btn=$('toggleMenu'),brand=top&&top.querySelector('.brand');
+if(!top||!btn)return;
+const toggle=()=>{const on=top.classList.toggle('open');btn.setAttribute('aria-expanded',on?'true':'false')};
+btn.addEventListener('click',toggle);
+/* Tocar na casinha do gato é só carinho/evolução/frase: nunca abre/fecha a fileira de botões (isso é pelo ⋮ e depois recolher). */
+if(brand)brand.addEventListener('click',e=>{if(e.target.closest('.nn-gato'))return;toggle()});
+const toolsBtn=$('topToolsBtn'),toolsPanel=$('topToolsPanel');
+if(toolsBtn&&toolsPanel){
+const closeTools=()=>{toolsPanel.hidden=true;toolsBtn.setAttribute('aria-expanded','false')};
+toolsBtn.addEventListener('click',e=>{e.stopPropagation();const open=toolsPanel.hidden;toolsPanel.hidden=!open;toolsBtn.setAttribute('aria-expanded',open?'true':'false')});
+toolsPanel.addEventListener('click',e=>{if(e.target.closest('button'))closeTools()});
+document.addEventListener('click',e=>{if(!toolsPanel.hidden&&!e.target.closest('.top-tools')&&!e.target.closest('#topToolsPanel'))closeTools()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeTools()})
+}
+}
+function setupShare(){
+const btn=$('shareBtn');
+if(!btn)return;
+btn.addEventListener('click',async()=>{
+const url=location.origin+location.pathname;
+const data={title:'Portal Favoritos',text:'Conheça o Portal Favoritos: busca, favoritos e projetos em um só lugar.',url};
+if(navigator.share){
+try{await navigator.share(data)}catch(e){}
+return
+}
+try{
+await navigator.clipboard.writeText(url);
+btn.lastChild.textContent='Link copiado!';
+setTimeout(()=>{btn.lastChild.textContent='Compartilhar'},2000)
+}catch(e){window.prompt('Copie o link:',url)}
+})
+}
+function setupFooter(){
+$('openTerms').addEventListener('click',()=>$('termsDialog').showModal());
+$('termsClose').addEventListener('click',()=>$('termsDialog').close());
+$('openPrivacy').addEventListener('click',()=>$('privacyDialog').showModal());
+$('privacyClose').addEventListener('click',()=>$('privacyDialog').close())
+}
+
+function setupUpdates(){
+if(!('serviceWorker' in navigator))return;
+const had=!!navigator.serviceWorker.controller;
+let reloading=false;
+navigator.serviceWorker.addEventListener('controllerchange',()=>{
+if(!had||reloading)return;
+reloading=true;
+const go=()=>{
+if(document.querySelector('dialog[open]')){setTimeout(go,3000);return}
+location.reload()
+};
+go()
+});
+navigator.serviceWorker.register('./service-worker.js',{updateViaCache:'none'}).then(reg=>{
+const check=()=>{reg.update().catch(()=>{})};
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)check()});
+window.addEventListener('online',check);
+setInterval(check,300000)
+}).catch(()=>{});
+if(navigator.storage&&navigator.storage.persist)navigator.storage.persist().catch(()=>{})
+}
+
+setupEngines();
+loadFavs();
+renderFavs();
+setupFavDialog();
+setupSettings();
+loadBg();
+loadShowcase();
+setupSync();
+setupFooter();setupShare();setupTopMenu();requestPersistentStorage();
+loadCounter();
+setupUpdates()
+})();
+</script>
+<dialog id="adminDialog">
+<div class="dlg">
+<h2>🔐 Área do administrador</h2>
+<div id="admLoginBox">
+<p class="hint">Entre com o mesmo e-mail e senha de administrador do Nossas Novidades para editar os projetos da vitrine. Visitante só vê a página, sem editar.</p>
+<div class="field"><label for="admEmail">E-mail</label><input id="admEmail" type="email" autocomplete="username" placeholder="seu e-mail de administrador"></div>
+<div class="field"><label for="admSenha">Senha</label><input id="admSenha" type="password" autocomplete="current-password" placeholder="sua senha"></div>
+<p class="status" id="admLoginStatus" role="status"></p>
+<div class="row"><button class="btn" type="button" id="admEntrar">Entrar</button><button class="btn light" type="button" id="admFechar1">Fechar</button></div>
+</div>
+<div id="admPanelBox" hidden>
+<p class="hint" id="admQuem"></p>
+<h3>Projetos da vitrine</h3>
+<div class="adm-list" id="admList"></div>
+<div class="row"><button class="btn" type="button" id="admNovo">➕ Novo projeto</button></div>
+<form id="admForm" hidden>
+<h3 id="admFormTitle">Novo projeto</h3>
+<div class="field"><label for="admNome">Nome</label><input id="admNome" type="text" maxlength="60" required></div>
+<div class="field"><label for="admDesc">Descrição</label><textarea id="admDesc" rows="3" maxlength="300"></textarea></div>
+<div class="field"><label for="admLink">Link</label><input id="admLink" type="text" inputmode="url" placeholder="https://..." required></div>
+<div class="field"><label for="admBotao">Texto do botão</label><input id="admBotao" type="text" maxlength="30" placeholder="Abrir projeto"></div>
+<div class="field"><label for="admImagem">Imagem (opcional, link)</label><input id="admImagem" type="text" inputmode="url" placeholder="https://.../icone.png"></div>
+<div class="field"><label for="admAcesso">Acesso</label><select id="admAcesso"><option value="livre">Livre</option><option value="pago">Pago</option></select></div>
+<label class="check"><input id="admDestaque" type="checkbox"> Destaque (acesso principal, no topo)</label>
+<div class="row"><button class="btn" type="submit">Salvar projeto</button><button class="btn light" type="button" id="admCancelar">Cancelar</button></div>
+</form>
+<p class="status" id="admStatus" role="status"></p>
+<p class="hint">Ao salvar, a lista vai para o banco (mesmo do Nossas Novidades) e vale para todos os visitantes. Se o banco recusar, fica salva neste navegador e você pode baixar o arquivo projetos.json.</p>
+<div class="row"><button class="btn light" type="button" id="admBaixar">Baixar projetos.json</button><button class="btn light" type="button" id="admSair">Sair</button><button class="btn" type="button" id="admFechar2">Fechar</button></div>
+</div>
+</div>
+</dialog>
+<script>
+(function(){
+"use strict";
+var SB='https://mthlzqymroeepjbqhlyn.supabase.co';
+var KEY='sb_publishable_BOXeUuAbO09R5Dv21bAE2w_loGxam6N';
+var $=function(id){return document.getElementById(id)};
+var sessao=null; try{sessao=JSON.parse(localStorage.getItem('pf_admin_sessao')||'null')}catch(e){}
+var editando=-1;
+function dados(){ if(!window.__pfDadosProjetos) window.__pfDadosProjetos={titulo:'Portal Favoritos',projetos:[]}; if(!Array.isArray(window.__pfDadosProjetos.projetos))window.__pfDadosProjetos.projetos=[]; return window.__pfDadosProjetos; }
+function status(el,msg,cls){el.textContent=msg||'';el.className='status '+(cls||'')}
+function mostrar(){
+  var logado=!!(sessao&&sessao.access_token);
+  $('admLoginBox').hidden=logado; $('admPanelBox').hidden=!logado;
+  if(logado){$('admQuem').textContent='Administrador: '+(sessao.email||''); renderLista();}
+}
+function renderLista(){
+  var box=$('admList'); box.textContent='';
+  dados().projetos.forEach(function(p,i){
+    var d=document.createElement('div'); d.className='adm-item';
+    var info=document.createElement('div'); info.className='info';
+    var s=document.createElement('strong'); s.textContent=(p.destaque?'⭐ ':'')+(p.nome||'Sem nome'); info.appendChild(s);
+    var sm=document.createElement('small'); sm.textContent=p.link||''; info.appendChild(sm); d.appendChild(info);
+    var acts=document.createElement('div'); acts.className='acts';
+    [['↑',function(){mover(i,-1)}],['↓',function(){mover(i,1)}],['Editar',function(){editar(i)}],['Excluir',function(){excluir(i)}]].forEach(function(par){
+      var b=document.createElement('button'); b.type='button'; b.textContent=par[0]; if(par[0]==='Excluir')b.className='del'; b.onclick=par[1]; acts.appendChild(b);
+    });
+    d.appendChild(acts); box.appendChild(d);
+  });
+  if(!dados().projetos.length) box.innerHTML='<p class="hint">Nenhum projeto ainda.</p>';
+}
+function aplicar(){ if(window.__pfRenderProjetos) window.__pfRenderProjetos(dados().projetos); renderLista(); }
+async function salvarBanco(){
+  try{ localStorage.setItem('pf_projetos_admin',JSON.stringify(dados())); }catch(e){}
+  aplicar();
+  if(!sessao||!sessao.access_token) return false;
+  try{
+    var r=await fetch(SB+'/rest/v1/configuracoes?on_conflict=chave',{method:'POST',headers:{apikey:KEY,Authorization:'Bearer '+sessao.access_token,'Content-Type':'application/json',Prefer:'resolution=merge-duplicates,return=minimal'},body:JSON.stringify({chave:'portal_projetos',valor:JSON.stringify(dados())})});
+    if(r.status===401&&sessao.refresh_token){ if(await renovar()) return salvarBanco(); }
+    return r.ok;
+  }catch(e){ return false; }
+}
+async function persistir(msgOk){
+  status($('admStatus'),'Salvando…');
+  var ok=await salvarBanco();
+  status($('admStatus'), ok?('✅ '+msgOk+' Salvo no banco, vale para todos os visitantes.'):('⚠️ '+msgOk+' Não consegui gravar no banco agora; ficou salvo neste navegador. Baixe o projetos.json se precisar.'), ok?'good':'bad');
+}
+async function renovar(){
+  try{
+    var r=await fetch(SB+'/auth/v1/token?grant_type=refresh_token',{method:'POST',headers:{apikey:KEY,'Content-Type':'application/json'},body:JSON.stringify({refresh_token:sessao.refresh_token})});
+    if(!r.ok)return false; var j=await r.json();
+    sessao.access_token=j.access_token; sessao.refresh_token=j.refresh_token||sessao.refresh_token;
+    localStorage.setItem('pf_admin_sessao',JSON.stringify(sessao)); return true;
+  }catch(e){return false}
+}
+function mover(i,dir){ var a=dados().projetos,j=i+dir; if(j<0||j>=a.length)return; var t=a[i];a[i]=a[j];a[j]=t; persistir('Ordem alterada.'); }
+function excluir(i){ var p=dados().projetos[i]; if(!confirm('Excluir o projeto "'+(p.nome||'')+'" da vitrine?'))return; dados().projetos.splice(i,1); $('admForm').hidden=true; persistir('Projeto excluído.'); }
+function editar(i){
+  editando=i; var p=dados().projetos[i]||{};
+  $('admFormTitle').textContent='Editar projeto';
+  $('admNome').value=p.nome||'';$('admDesc').value=p.descricao||'';$('admLink').value=p.link||'';
+  $('admBotao').value=p.botao||'';$('admImagem').value=typeof p.imagem==='string'?p.imagem:'';
+  $('admAcesso').value=p.acesso==='pago'?'pago':'livre';$('admDestaque').checked=!!p.destaque;
+  $('admForm').hidden=false; $('admNome').focus();
+}
+$('admNovo').onclick=function(){ editando=-1; $('admForm').reset(); $('admFormTitle').textContent='Novo projeto'; $('admForm').hidden=false; $('admNome').focus(); };
+$('admCancelar').onclick=function(){ $('admForm').hidden=true; };
+$('admForm').onsubmit=function(ev){
+  ev.preventDefault();
+  var link=$('admLink').value.trim(); if(link&&!/^https?:\/\//i.test(link))link='https://'+link;
+  var p={nome:$('admNome').value.trim(),descricao:$('admDesc').value.trim(),link:link,botao:$('admBotao').value.trim()||'Abrir projeto',acesso:$('admAcesso').value,destaque:$('admDestaque').checked};
+  var img=$('admImagem').value.trim(); if(img)p.imagem=img; else p.iconeAuto=true;
+  if(p.destaque)dados().projetos.forEach(function(x){x.destaque=false});
+  if(editando>=0){ var antigo=dados().projetos[editando]; if(!img&&antigo&&antigo.imagem)p.imagem=antigo.imagem; dados().projetos[editando]=p; }
+  else dados().projetos.push(p);
+  $('admForm').hidden=true; persistir('Projeto salvo.');
+};
+$('admEntrar').onclick=async function(){
+  var email=$('admEmail').value.trim(), senha=$('admSenha').value;
+  if(!email||!senha){status($('admLoginStatus'),'Preencha e-mail e senha.','bad');return}
+  status($('admLoginStatus'),'Entrando…');
+  try{
+    var r=await fetch(SB+'/auth/v1/token?grant_type=password',{method:'POST',headers:{apikey:KEY,'Content-Type':'application/json'},body:JSON.stringify({email:email,password:senha})});
+    var j=await r.json().catch(function(){return{}});
+    if(!r.ok||!j.access_token){status($('admLoginStatus'),'Não entrou: confira e-mail e senha de administrador.','bad');return}
+    sessao={access_token:j.access_token,refresh_token:j.refresh_token,email:(j.user&&j.user.email)||email};
+    try{localStorage.setItem('pf_admin_sessao',JSON.stringify(sessao))}catch(e){}
+    $('admSenha').value=''; status($('admLoginStatus'),''); mostrar();
+  }catch(e){status($('admLoginStatus'),'Sem conexão agora. Tente de novo.','bad')}
+};
+$('admSair').onclick=function(){ sessao=null; try{localStorage.removeItem('pf_admin_sessao')}catch(e){} mostrar(); };
+$('admBaixar').onclick=function(){
+  var blob=new Blob([JSON.stringify(dados(),null,2)],{type:'application/json'});
+  var a=document.createElement('a'); a.href=URL.createObjectURL(blob); a.download='projetos.json'; a.click(); setTimeout(function(){URL.revokeObjectURL(a.href)},2000);
+};
+function abrir(){ mostrar(); var d=$('adminDialog'); if(d.showModal)d.showModal(); else d.setAttribute('open',''); }
+$('openAdmin').onclick=abrir; $('openAdminFoot').onclick=abrir;
+$('admFechar1').onclick=function(){$('adminDialog').close()};
+$('admFechar2').onclick=function(){$('adminDialog').close()};
+if(location.hash==='#admin') setTimeout(abrir,600);
+})();
+</script>
+
+<script>
+(function(){
+  "use strict";
+  var gato=document.getElementById("nn-gato");
+  if(!gato) return;
+  var balao=document.getElementById("nn-gato-balao");
+  var pupilas=document.getElementById("nn-gato-pupilas");
+  var calmo=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var visivel=true, ocupado=false, ultimoToque=0;
+  var frases=[
+    "psiu… já viu os projetos de hoje?",
+    "miau baixinho… compartilha com quem você gosta?",
+    "ronron… instala o aplicativo, é rapidinho.",
+    "psiu… guarda seus favoritos aqui.",
+    "miau… tem novidade no Nossas Novidades.",
+    "ronron… toca em mim de novo?",
+    "psiu… toca num projeto para abrir.",
+    "miau baixinho… obrigado pela visita!"
+  ];
+  var fraseIdx=Math.floor(Math.random()*frases.length);
+  function sussurra(texto,tempo){
+    balao.textContent=texto;
+    balao.classList.add("mostra");
+    clearTimeout(balao._t);
+    balao._t=setTimeout(function(){balao.classList.remove("mostra");},tempo||3400);
+  }
+  function classe(nome,tempo){
+    gato.classList.add(nome);
+    setTimeout(function(){gato.classList.remove(nome);},tempo);
+  }
+  function olhar(x,y){
+    var r=gato.getBoundingClientRect();
+    var cx=r.left+r.width/2, cy=r.top+r.height/2;
+    var dx=Math.max(-1,Math.min(1,(x-cx)/260));
+    var dy=Math.max(-1,Math.min(1,(y-cy)/260));
+    pupilas.style.transform="translate("+(dx*3.4)+"px,"+(dy*2.6)+"px)";
+  }
+  var ultimoOlhar=0;
+  function segue(e){
+    if(calmo||!visivel) return;
+    var agora=Date.now(); if(agora-ultimoOlhar<60) return; ultimoOlhar=agora;
+    var p=e.touches?e.touches[0]:e; if(p) olhar(p.clientX,p.clientY);
+  }
+  document.addEventListener("pointermove",segue,{passive:true});
+  document.addEventListener("touchmove",segue,{passive:true});
+
+  var acoes=[
+    function(){ classe("g-pisca-devagar",1250); sussurra("pisc… eu gosto de você."); },
+    function(){ classe("g-orelha-mexe",900); olhar(0,innerHeight/2); },
+    function(){ classe("g-dilata",2200); sussurra("uau… quanta novidade!"); },
+    function(){ classe("g-ronrona",2400); sussurra("ronron ronron…",2600); },
+    function(){ classe("g-mia",1100); sussurra("miau… bem baixinho."); },
+    function(){ classe("g-boceja",1900); sussurra("bocejo… só um cochilo."); },
+    function(){ classe("g-lambe",2600); sussurra("lambe, lambe… patinha limpa."); },
+    function(){ classe("g-caca",4200); classe("g-dilata",4200); sussurra("psiu… uma borboleta!"); },
+    function(){ classe("g-sai",2600); sussurra("saí da casinha para ver você!"); },
+    function(){ classe("g-entra",2400); sussurra("vou só espiar da casinha…"); },
+    function(){ classe("g-espreguica",2200); sussurra("espreguiça… que preguiça boa."); },
+    function(){ classe("g-rola",1750); sussurra("rola, rola… barriguinha para cima!"); },
+    function(){ classe("g-visita-abelha",4600); classe("g-dilata",4600); olhar(0,0); sussurra("psiu… uma abelhinha trabalhando!"); },
+    function(){ classe("g-visita-joaninha",4600); olhar(0,innerHeight); sussurra("olha… uma joaninha de sorte!"); },
+    function(){ classe("g-visita-passarinho",4600); olhar(innerWidth,0); sussurra("ouviu? o passarinho cantou no telhado."); },
+    function(){ classe("g-visita-ratinho",4200); classe("g-caca",2600); olhar(0,innerHeight); sussurra("psiu… um ratinho espiando. só olhar, tá?"); },
+    function(){ classe("g-visita-peixinho",4600); olhar(innerWidth,innerHeight); sussurra("plim! o peixinho pulou no potinho."); },
+    function(){ sussurra(frases[fraseIdx++%frases.length],3800); },
+    function(){
+      ocupado=true; classe("g-dorme",5200); sussurra("zzz… me acorda com um toque?",3000);
+      setTimeout(function(){ocupado=false; classe("g-pisca-devagar",1100); sussurra("acordei! miau…");},5300);
+    }
+  ];
+  function pisca(){
+    if(visivel&&!calmo&&!gato.classList.contains("g-dorme")) classe("g-pisca",260);
+    setTimeout(pisca,2200+Math.random()*3400);
+  }
+  function rotina(){
+    if(visivel&&!calmo&&!ocupado&&document.visibilityState==="visible"){
+      acoes[Math.floor(Math.random()*acoes.length)]();
+    }
+    setTimeout(rotina,5200+Math.random()*5200);
+  }
+  gato.addEventListener("click",function(ev){
+    ev.stopPropagation(); /* carinho no gato não abre nem fecha botões do cabeçalho */
+    var agora=Date.now(); if(agora-ultimoToque<450) return; ultimoToque=agora;
+    gato.classList.remove("g-dorme"); ocupado=false;
+    classe("g-ama",1500); classe("g-ronrona",1800); classe("g-pisca-devagar",1100);
+    sussurra(frases[fraseIdx++%frases.length],3800);
+  });
+  if("IntersectionObserver" in window){
+    new IntersectionObserver(function(es){visivel=es[0].isIntersecting;},{threshold:.05}).observe(gato);
+  }
+  if(!calmo){
+    setTimeout(function(){sussurra("psiu… oi! moro nesta casinha.",3800);},1400);
+    setTimeout(pisca,1800);
+    setTimeout(rotina,6500);
+  }
+})();
+</script>
+
+<!-- ===== Casinha viva que evolui (2026-12-15) ===== -->
+<style>
+.nn-evo{position:absolute;inset:0;pointer-events:none;z-index:5}
+.nn-evo span{position:absolute;font-size:15px;line-height:1;filter:drop-shadow(0 2px 2px rgba(0,0,0,.25));animation:nnEvoFloat 3.4s ease-in-out infinite}
+.nn-evo .e1{left:-8px;top:6px}.nn-evo .e2{right:-9px;top:2px;animation-delay:.6s}
+.nn-evo .e3{left:-10px;bottom:26px;animation-delay:1.1s}.nn-evo .e4{right:-10px;bottom:30px;animation-delay:.3s}
+.nn-evo .e5{left:2px;top:-10px;animation-delay:1.6s}.nn-evo .e6{right:4px;top:-11px;animation-delay:.9s}
+.nn-evo .e7{left:-6px;bottom:8px;animation-delay:2s}.nn-evo .e8{right:-7px;bottom:10px;animation-delay:1.4s}
+@keyframes nnEvoFloat{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(-5px) rotate(5deg)}}
+.nn-evo-noite .nn-evo span{filter:drop-shadow(0 0 6px rgba(255,240,170,.9))}
+@media (prefers-reduced-motion:reduce){.nn-evo span{animation:none!important}}
+</style>
+<script>
+(function(){
+ /* Casinha evoluindo BEM devagar (2026-12-15): comeca so o gato.
+    No maximo 1 amiguinho novo por dia, cada um por uma acao diferente. */
+ var gato=document.querySelector('.nn-gato'); if(!gato||gato.dataset.evo)return; gato.dataset.evo='1';
+ var balao=gato.querySelector('.nn-gato-balao');
+ var agora=new Date(), hora=agora.getHours(), noite=(hora>=19||hora<6);
+ var chave='nn_casinha_evolucao_v1';
+ var dados={visitas:0,carinho:0,dia:''};
+ try{dados=Object.assign(dados,JSON.parse(localStorage.getItem(chave)||'{}'))}catch(e){}
+ function diaLocal(d){return d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2)}
+ var hoje=diaLocal(agora);
+ function salvar(){try{localStorage.setItem(chave,JSON.stringify(dados))}catch(e){}}
+ function marca(lista){ if(lista.indexOf(hoje)<0){lista.push(hoje); if(lista.length>60)lista.splice(0,lista.length-60);} }
+ /* Migracao suave: quem ja estava em nivel alto volta a ver poucos amiguinhos
+    e ganha aos poucos. Carinho total e visitas sao preservados. */
+ if(!dados.v2){
+   dados.v2=1; dados.amigos=[]; dados.ultimoNovo=hoje; /* hoje: so o gato */
+   dados.diasVisitados=[]; dados.diasCarinho=[]; dados.diasExplorou=[];
+   dados.diasBusca=[]; dados.diasTempo=[]; dados.explorou=0; dados.buscas=0;
+ }
+ dados.amigos=dados.amigos||[]; dados.diasVisitados=dados.diasVisitados||[];
+ dados.diasCarinho=dados.diasCarinho||[]; dados.diasExplorou=dados.diasExplorou||[];
+ dados.diasBusca=dados.diasBusca||[]; dados.diasTempo=dados.diasTempo||[];
+ if(dados.dia!==hoje){dados.visitas=(dados.visitas||0)+1;dados.dia=hoje}
+ marca(dados.diasVisitados); salvar();
+
+ /* Ordem lenta: cada amiguinho pede uma acao diferente */
+ var ORDEM=[
+  {id:'borboleta',emoji:'🦋',frase:'Uma borboleta veio morar no jardim 🦋',
+   ok:function(d){return d.diasVisitados.length>=2}},                 /* voltar outro dia */
+  {id:'abelha',emoji:'🐝',frase:'Uma abelhinha chegou para ajudar 🐝',
+   ok:function(d){return (d.explorou||0)>=1}},                        /* abrir post/favorito/projeto */
+  {id:'joaninha',emoji:'🐞',frase:'Uma joaninha de sorte apareceu 🐞',
+   ok:function(d){return d.diasCarinho.length>=3}},                   /* carinho em 3 dias diferentes */
+  {id:'passarinho',emoji:'🐦',frase:'Um passarinho pousou no telhado 🐦',
+   ok:function(d){return d.diasBusca.length>=1}},                     /* usar busca ou compartilhar */
+  {id:'sapo',emoji:'🐸',frase:'Um sapinho veio visitar a casinha 🐸',
+   ok:function(d){return d.diasTempo.length>=2}},                     /* ficar 2min na pagina em 2 dias */
+  {id:'cachorro',emoji:'🐶',frase:'Um cachorrinho virou vizinho da casinha 🐶',
+   ok:function(d){return d.diasVisitados.length>=5}},                 /* visitas em 5 dias diferentes */
+  {id:'tartaruga',emoji:'🐢',frase:'Uma tartaruga chegou, sem pressa nenhuma 🐢',
+   ok:function(d){return (d.carinho||0)>=30&&d.diasCarinho.length>=5}},/* muito carinho, em varios dias */
+  {id:'ourico',emoji:'🦔',frase:'Um ouriço tímido apareceu no jardim 🦔',
+   ok:function(d){return d.diasExplorou.length>=3&&d.diasVisitados.length>=7}} /* explorar em 3 dias + 7 visitas */
+ ];
+ if(noite)gato.classList.add('nn-evo-noite');
+ var camada=document.createElement('span');camada.className='nn-evo';camada.setAttribute('aria-hidden','true');
+ gato.appendChild(camada);
+ function mostraAmigo(idx){
+   var s=document.createElement('span');s.className='e'+(idx+1);
+   s.textContent=ORDEM[idx].emoji;s.dataset.amigo=ORDEM[idx].id;camada.appendChild(s);
+ }
+ dados.amigos.forEach(function(id){var i=ORDEM.findIndex(function(a){return a.id===id});if(i>=0)mostraAmigo(i)});
+ function falar(t){if(!balao)return;balao.textContent=t;balao.classList.add('mostra');clearTimeout(balao._t);balao._t=setTimeout(function(){balao.classList.remove('mostra')},4600)}
+ /* Tenta liberar SO o proximo amiguinho, no maximo 1 por dia */
+ function tentaEvoluir(){
+   if(dados.ultimoNovo===hoje)return false;             /* ja ganhou um hoje (ou dia da migracao) */
+   var prox=ORDEM[dados.amigos.length]; if(!prox)return false;
+   if(!prox.ok(dados))return false;
+   dados.amigos.push(prox.id); dados.ultimoNovo=hoje; salvar();
+   mostraAmigo(dados.amigos.length-1); falar(prox.frase); return true;
+ }
+ var frases=noite?['Boa noite! A casinha está quietinha 🌙','Hora de descansar na casinha 🌙','Sonhos bons para você!']
+   :['Bom dia! A casinha está ganhando amigos, devagarinho','Volte amanhã, quem sabe tem visita nova','Carinho com calma faz a casinha evoluir 💛'];
+ setTimeout(function(){ if(!tentaEvoluir()) falar(frases[Math.floor(Math.random()*frases.length)]); },1600);
+
+ /* Acoes diferentes que contam para a evolucao (sem pressa) */
+ gato.addEventListener('click',function(){
+   dados.carinho=(dados.carinho||0)+1; marca(dados.diasCarinho); salvar();
+   if(!tentaEvoluir()&&dados.carinho%5===0)falar('Miau! Obrigado pelo carinho 💛');
+ });
+ document.addEventListener('click',function(ev){
+   var el=ev.target&&ev.target.closest?ev.target.closest('a,button'):null;
+   if(!el||gato.contains(el))return;
+   var texto=(el.textContent||'').toLowerCase();
+   if(/compartilhar|whatsapp|e-mail|email/.test(texto)){ marca(dados.diasBusca); }
+   dados.explorou=(dados.explorou||0)+1; marca(dados.diasExplorou); salvar(); tentaEvoluir();
+ },true);
+ document.addEventListener('input',function(ev){
+   var el=ev.target; if(!el||!el.tagName)return;
+   var dica=((el.getAttribute&&el.getAttribute('placeholder'))||'')+' '+(el.type||'');
+   if(/pesquis|busca|search/i.test(dica)&&String(el.value||'').trim().length>=2){
+     dados.buscas=(dados.buscas||0)+1; marca(dados.diasBusca); salvar(); tentaEvoluir();
+   }
+ },true);
+ /* Ficar um tempo na pagina conta, mas so 1 vez por dia */
+ setTimeout(function(){ if(!document.hidden){marca(dados.diasTempo);salvar();tentaEvoluir();} },120000);
+})();
+</script>
+
+<!-- ===== Sons leves da casinha: só ao tocar (2026-12-15) ===== -->
+<style>
+/* amiguinhos tocáveis: área de toque um pouco maior, sem mudar o desenho */
+.nn-evo span{pointer-events:auto;cursor:pointer;padding:5px;margin:-5px;-webkit-tap-highlight-color:transparent}
+.nn-gato.g-visita-abelha .g-abelhinha,.nn-gato.g-visita-joaninha .g-joaninha,
+.nn-gato.g-visita-passarinho .g-passarinho,.nn-gato.g-visita-ratinho .g-ratinho,
+.nn-gato.g-visita-peixinho .g-peixinho{pointer-events:auto;cursor:pointer}
+</style>
+<script>
+(function(){
+ "use strict";
+ var gato=document.querySelector('.nn-gato'); if(!gato||gato.dataset.som)return; gato.dataset.som='1';
+ var ctx=null, master=null, ultimoToque=0;
+
+ function garanteCtx(){
+   var AC=window.AudioContext||window.webkitAudioContext; if(!AC)return false;
+   if(!ctx){
+     ctx=new AC();
+     master=ctx.createGain(); master.gain.value=.9;
+     var comp=ctx.createDynamicsCompressor();
+     master.connect(comp); comp.connect(ctx.destination);
+   }
+   if(ctx.state==='suspended')ctx.resume();
+   return ctx.state!=='closed';
+ }
+ /* um tom suave com envelope; frequências em Hz, ganho bem baixinho */
+ function tom(f0,f1,atraso,dur,tipo,ganho){
+   if(!ctx)return;
+   var t=ctx.currentTime+(atraso||0), o=ctx.createOscillator(), g=ctx.createGain();
+   o.type=tipo||'sine';
+   o.frequency.setValueAtTime(Math.max(30,f0),t);
+   o.frequency.exponentialRampToValueAtTime(Math.max(30,f1),t+dur);
+   g.gain.setValueAtTime(0.0001,t);
+   g.gain.exponentialRampToValueAtTime(ganho||.03,t+Math.min(.04,dur*.3));
+   g.gain.exponentialRampToValueAtTime(0.0001,t+dur);
+   o.connect(g); g.connect(master); o.start(t); o.stop(t+dur+.05);
+ }
+ function miado(){
+   var v=.92+Math.random()*.16; /* varia um pouquinho, sem irritar */
+   tom(540*v,850*v,0,.14,'triangle',.045);
+   tom(850*v,470*v,.13,.26,'triangle',.04);
+   tom(1080*v,940*v,.02,.3,'sine',.01);
+ }
+ var sons={
+   gato:miado,
+   passarinho:function(){tom(2350,3250,0,.09,'sine',.022);tom(2600,3450,.13,.09,'sine',.02);tom(2350,3100,.27,.11,'sine',.016)},
+   abelha:function(){ /* zumbidinho curto e baixinho */
+     if(!ctx)return; var t=ctx.currentTime,o=ctx.createOscillator(),g=ctx.createGain(),lfo=ctx.createOscillator(),lg=ctx.createGain(),f=ctx.createBiquadFilter();
+     o.type='sawtooth';o.frequency.value=165;f.type='lowpass';f.frequency.value=650;
+     g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(.012,t+.06);
+     g.gain.setValueAtTime(.012,t+.34);g.gain.exponentialRampToValueAtTime(.0001,t+.5);
+     lfo.frequency.value=24;lg.gain.value=.005;lfo.connect(lg);lg.connect(g.gain);
+     o.connect(f);f.connect(g);g.connect(master);o.start(t);lfo.start(t);o.stop(t+.55);lfo.stop(t+.55)},
+   sapo:function(){tom(210,125,0,.13,'triangle',.04);tom(195,115,.19,.15,'triangle',.034)},
+   cachorro:function(){tom(430,290,0,.13,'triangle',.04);tom(400,275,.19,.11,'triangle',.03)},
+   coruja:function(){tom(385,335,0,.24,'sine',.04);tom(375,325,.34,.3,'sine',.036)},
+   borboleta:function(){tom(1250,1850,0,.2,'sine',.018)},
+   joaninha:function(){tom(1450,1950,0,.16,'sine',.016)},
+   vagalume:function(){tom(1750,2350,0,.22,'sine',.014);tom(1950,2550,.24,.18,'sine',.01)},
+   caracol:function(){tom(700,980,0,.28,'sine',.016)},
+   tartaruga:function(){tom(520,680,0,.3,'sine',.018)},
+   ourico:function(){tom(980,760,0,.1,'triangle',.02);tom(1050,800,.13,.1,'triangle',.016)},
+   ratinho:function(){tom(1900,2400,0,.07,'sine',.016);tom(2000,2500,.1,.07,'sine',.013)},
+   peixinho:function(){tom(880,1420,0,.16,'sine',.02)},
+   lua:function(){tom(660,990,0,.4,'sine',.014)}
+ };
+ var porEmoji={'🦋':'borboleta','🐝':'abelha','🐞':'joaninha','🐦':'passarinho','🐸':'sapo',
+   '🐶':'cachorro','🐢':'tartaruga','🦔':'ourico','🦉':'coruja','✨':'vagalume','🌙':'lua','🐌':'caracol'};
+
+ /* SOM SÓ NO TOQUE: nada ambiente, nada ao aparecer/evoluir, sem botão de desligar */
+ function toca(nome){
+   if(document.hidden||!sons[nome])return false;
+   var agora=Date.now(); if(agora-ultimoToque<350)return false; ultimoToque=agora;
+   if(!garanteCtx())return false;
+   try{sons[nome]()}catch(e){return false}
+   return true;
+ }
+
+ /* tocar no gato: miado leve (o carinho/evolução continuam nos outros códigos) */
+ gato.addEventListener('click',function(){ toca('gato'); });
+
+ /* tocar em cada amiguinho visível da evolução: só o som dele, sem miado junto */
+ function ligaAmigo(el){
+   if(!el||el.dataset.somToque)return;
+   var nome=porEmoji[(el.textContent||'').trim()]; if(!nome)return;
+   el.dataset.somToque='1';
+   el.setAttribute('title','Toque para ouvir');
+   el.addEventListener('click',function(ev){
+     ev.stopPropagation(); ev.preventDefault();
+     toca(nome);
+   });
+ }
+ function ligaAmigos(){
+   var lista=gato.querySelectorAll('.nn-evo span');
+   Array.prototype.forEach.call(lista,ligaAmigo);
+ }
+ ligaAmigos();
+ /* amiguinhos que surgirem depois (evolução/visitante surpresa) também ficam tocáveis,
+    mas NENHUM som toca sozinho ao aparecerem */
+ if('MutationObserver' in window){
+   new MutationObserver(ligaAmigos).observe(gato,{childList:true,subtree:true});
+ }
+
+ /* visitantes da rotina (abelha, joaninha, passarinho, ratinho, peixinho):
+    som só se tocar neles enquanto estão visíveis */
+ var visitantes=[['.g-abelhinha','abelha','g-visita-abelha'],
+   ['.g-joaninha','joaninha','g-visita-joaninha'],
+   ['.g-passarinho','passarinho','g-visita-passarinho'],
+   ['.g-ratinho','ratinho','g-visita-ratinho'],
+   ['.g-peixinho','peixinho','g-visita-peixinho']];
+ visitantes.forEach(function(v){
+   var el=gato.querySelector(v[0]); if(!el)return;
+   el.addEventListener('click',function(ev){
+     if(!gato.classList.contains(v[2]))return; /* invisível: toque é do gato */
+     ev.stopPropagation(); ev.preventDefault();
+     toca(v[1]);
+   });
+ });
+})();
+</script>
+
+<nav class="bottom-nav" aria-label="Navegação rápida">
+<a href="#searchForm">Buscar</a><a href="#favSection">Favoritos</a><a href="#showcase">Projetos</a><a href="#pedido">Pedido</a>
+</nav>
+<script>
+(function(){
+var b=document.getElementById('backupFavBtn');
+if(b)b.addEventListener('click',function(){var e=document.getElementById('exportBtn');if(e)e.click();});
+function textoPedido(){
+var nome=document.getElementById('pedNome').value.trim();
+var tipo=document.getElementById('pedTipo').value;
+var msg=document.getElementById('pedMsg').value.trim();
+var quando=document.getElementById('pedQuando').value.trim();
+var contato=document.getElementById('pedContato').value.trim();
+var linhas=['Olá, Alexandre! Vim pelo Portal Favoritos.'];
+if(nome)linhas.push('Meu nome é '+nome+'.');
+linhas.push('Preciso de: '+tipo+'.');
+if(msg)linhas.push(msg);
+if(quando)linhas.push('Melhor horário para conversar: '+quando+'.');
+if(contato)linhas.push('Prefiro resposta: '+contato+'.');
+return linhas.join('\n');
+}
+function status(t){document.getElementById('pedStatus').textContent=t;}
+document.getElementById('pedCopiar').addEventListener('click',async function(){
+var t=textoPedido();
+try{await navigator.clipboard.writeText(t);status('Mensagem copiada. Agora é só colar onde quiser enviar.');}
+catch(e){prompt('Copie a mensagem:',t);}
+});
+document.getElementById('pedEmail').addEventListener('click',function(){
+var assunto=encodeURIComponent('Pedido pelo Portal Favoritos');
+var corpo=encodeURIComponent(textoPedido());
+location.href='mailto:morchemarques@gmail.com?subject='+assunto+'&body='+corpo;
+});
+document.getElementById('pedCompartilhar').addEventListener('click',async function(){
+var dados={title:'Portal Favoritos',text:'Busca, favoritos e projetos em um só lugar.',url:'https://morchemarques.github.io/portal-favoritos/'};
+try{if(navigator.share){await navigator.share(dados);return;}}catch(e){if(e&&e.name==='AbortError')return;}
+try{await navigator.clipboard.writeText(dados.url);status('Link do portal copiado.');}
+catch(e){prompt('Copie o link do portal:',dados.url);}
+});
+})();
+</script>
+</body>
+</html>
